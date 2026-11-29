@@ -84,6 +84,19 @@ runs:
   using: composite
   
   steps:
+    - name: ⏩ Next wiki's jobs on applying
+      shell: bash
+      env:
+        BASE: "D:/a/_actions/eq19/eq19/v2/.github"
+      run: |
+        if [[ '${{ inputs.failure_status }}' == 'false' ]]; then
+
+          TARGET_WIKI="https://${{ github.actor }}:${{ inputs.token }}@github.com/$TARGET_REPOSITORY.wiki.git"
+          rm -rf $RUNNER_TEMP/wiki && git clone $TARGET_WIKI $RUNNER_TEMP/wiki
+          cat $RUNNER_TEMP/wiki/_Sidebar.md
+  
+        fi
+
     - name: ⏪ Rewind all jobs on failure
       if: runner.os == 'Windows'
       shell: bash
@@ -205,10 +218,11 @@ runs:
         fi
 
     - name: ⚧️ Rerun workflow if failed
-      if: runner.os == 'Linux'
-      #if: ${{ failure() }}
+      if: ${{ failure() && github.job == 'parsering' && env.SKIP_REMAINING_STEPS != 'true' }}
       shell: bash
       run: |
-        [[ "$GITHUB_JOB" == "parsering" ]] && gh workflow run "main.yml" --repo "$REPO_NAME" \
-          --raw-field "RUN_MODE=$RUN_MODE" --raw-field "REMOVE_RUNNER=$REMOVE_RUNNER" \
-          --raw-field "REDUCE_EPOCH=$REDUCE_EPOCH" --raw-field "BYPASS_LEXERING=$BYPASS_LEXERING"
+        gh workflow run "main.yml" --repo "$REPO_NAME" \
+          --raw-field "RUN_MODE=$RUN_MODE" \
+          --raw-field "REMOVE_RUNNER=$REMOVE_RUNNER" \
+          --raw-field "REDUCE_EPOCH=$REDUCE_EPOCH" \
+          --raw-field "BYPASS_LEXERING=$BYPASS_LEXERING"
