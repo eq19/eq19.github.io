@@ -20,7 +20,7 @@ on:
   #push:
   workflow_run:
     types: [completed]
-    workflows: ["pages-build"]
+    workflows: ["pages-build-deployment"]
   repository_dispatch:
     types: [trigger_action, retry_workflow]
   workflow_dispatch:
@@ -199,7 +199,6 @@ jobs:
         uses: eq19/parser@v2
         id: set-parser
         with:
-          token: ${{ secrets.ACCESS_TOKEN }}
           chat_id: ${{ secrets.MESSAGE_API }}
           api_key: ${{ secrets.ACCESS_API }}
           api_secret: ${{ secrets.ACCESS_KEY }}
@@ -207,7 +206,6 @@ jobs:
           live_token: ${{ secrets.LIVE_TOKEN }}
           bot_token: ${{ secrets.MONITOR_TOKEN }}
           logs_token: ${{ secrets.WARNING_TOKEN }}
-          credentials: ${{ secrets.GCP_CREDENTIALS }}
           pauli_sum: ${{ needs.lexering.outputs.function }}
           failure_status: ${{ contains(steps.check-out.conclusion, 'failure') ||
             (env.JOBS_ID == 4 && contains(needs.lexering.result, 'failure')) }}
@@ -217,9 +215,6 @@ jobs:
         uses: eq19/syntax@v2
         id: eval-syntax
         with:
-          token: ${{ secrets.ACCESS_TOKEN }}
-          api_key: ${{ secrets.ACCESS_API }}
-          api_secret: ${{ secrets.ACCESS_KEY }}
           credentials: ${{ secrets.GCP_CREDENTIALS }}
           pauli_sum: ${{ toJSON(steps.set-parser.outputs) }}
           failure_status: ${{ contains(steps.set-parser.conclusion, 'failure') ||
@@ -230,9 +225,6 @@ jobs:
         id: grammar-rules
         if: always()
         with:
-          token: ${{ secrets.ACCESS_TOKEN }}
-          credentials: ${{ secrets.GCP_CREDENTIALS }}
-          pauli_sum: ${{ toJSON(steps.eval-syntax.outputs) }}
           failure_status: ${{ contains(steps.eval-syntax.conclusion, 'failure') ||
             (env.JOBS_ID == 4 && contains(needs.lexering.result, 'failure')) }}
           #manual_force_cancel: gh run cancel 19411342256 --repo eq19/grammar --force
