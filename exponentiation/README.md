@@ -1502,6 +1502,8 @@ Thus, the 96 represents the mathematical component structure of the twelve matte
 
 [![physics-standard-model](https://github.com/user-attachments/assets/87edec22-c33b-4dbb-9cdf-6ce85e909ada)](https://home.cern/science/physics/standard-model)
 
+Fermions are the basic building blocks of all [matter](https://en.m.wikipedia.org/wiki/Matter). They are classified according to whether they interact via the [strong interaction](https://en.m.wikipedia.org/wiki/Strong_interaction) or not.
+
 ## Renormalization
 
 The greatest problem in theoretical physics is combining the general relativity with quantum mechanics. Actually it is related to a non-standard renormalization. 
@@ -2323,7 +2325,7 @@ Fermion particles are described by [Fermi–Dirac statistics](https://en.m.wikip
   - Their respective [antiparticles](https://en.m.wikipedia.org/wiki/Antiparticle) are the [antiquarks](https://en.m.wikipedia.org/wiki/Antiquark), which are identical except that they carry the opposite electric charge (for example the up quark carries charge +2⁄3, while the up antiquark carries charge −2⁄3), color charge, and baryon number.
   - There are six [flavors](https://en.m.wikipedia.org/wiki/Flavor_(particle_physics)) of quarks; the three positively charged quarks are called ***up-type quarks*** while the three negatively charged quarks are called ***down-type quarks***.
 
-All known fermions except [neutrinos](https://en.m.wikipedia.org/wiki/Neutrinos), are also [Dirac fermions](https://en.m.wikipedia.org/wiki/Dirac_fermion); that is, each known fermion has its own distinct [antiparticle](https://en.m.wikipedia.org/wiki/Antiparticle). It is not known whether the [neutrino](https://en.m.wikipedia.org/wiki/Neutrino) is a [Dirac fermion](https://en.m.wikipedia.org/wiki/Dirac_fermion) or a [Majorana fermion](https://en.m.wikipedia.org/wiki/Majorana_fermion).[[4]](https://en.m.wikipedia.org/wiki/List_of_particles#cite_note-4) Fermions are the basic building blocks of all [matter](https://en.m.wikipedia.org/wiki/Matter). They are classified according to whether they interact via the [strong interaction](https://en.m.wikipedia.org/wiki/Strong_interaction) or not.
+All known fermions except [neutrinos](https://en.m.wikipedia.org/wiki/Neutrinos), are also [Dirac fermions](https://en.m.wikipedia.org/wiki/Dirac_fermion); that is, each known fermion has its own distinct [antiparticle](https://en.m.wikipedia.org/wiki/Antiparticle). It is not known whether the [neutrino](https://en.m.wikipedia.org/wiki/Neutrino) is a [Dirac fermion](https://en.m.wikipedia.org/wiki/Dirac_fermion) or a [Majorana fermion](https://en.m.wikipedia.org/wiki/Majorana_fermion).[[4]](https://en.m.wikipedia.org/wiki/List_of_particles#cite_note-4)
 ```
 
 [![Electrodynamics](https://github.com/eq19/maps/assets/8466209/b8629985-8996-4819-9e19-a106b98eed48)](https://github.com/eq19/maps/files/13930310/Mexican_nu_Lecture_1_2009.pdf)
