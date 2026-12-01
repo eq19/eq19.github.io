@@ -1448,11 +1448,11 @@ Answer-3: 6 flavour x 3 colour x 4 bispinor = 72 quarks
 ```
 
 ```note
-In order to be ***[four-spinors](https://en.wikipedia.org/wiki/Dirac_spinor#Four-spinor_for_particles)*** like the electron and other [lepton](https://en.wikipedia.org/wiki/Lepton) components, there must be one quark component for every combination of [flavour](https://en.wikipedia.org/wiki/Flavor_(particle_physics)) and [colour](https://en.wikipedia.org/wiki/Color_charge), ***bringing the total to 24 (3 for charged leptons, 3 for neutrinos, and 2·3·3 = 18 for quarks). Each of these is a four (4) component [bispinor](https://en.wikipedia.org/wiki/Bispinor), for a total of [96 complex-valued components](https://github.com/eq19/maps/files/13796986/NEUTRINOS_Mysterious_Particles_with_Fascinating_Fe.pdf) for the fermion field***. _([Wikipedia](https://en.wikipedia.org/wiki/Mathematical_formulation_of_the_Standard_Model))_
+In order to be ***[four-spinors](https://en.wikipedia.org/wiki/Dirac_spinor#Four-spinor_for_particles)*** like the electron and other [lepton](https://en.wikipedia.org/wiki/Lepton) components, there must be one quark component for every combination of [flavour](https://en.wikipedia.org/wiki/Flavor_(particle_physics)) and [colour](https://en.wikipedia.org/wiki/Color_charge), ***bringing the total to 24 (3 for charged leptons, 3 for neutrinos, and 2·3·3 = 18 for quarks). Each of these is a four (4) component [bispinor](https://en.wikipedia.org/wiki/Bispinor), for a total of [96 complex-valued components](https://github.com/eq19/maps/files/13796986/NEUTRINOS_Mysterious_Particles_with_Fascinating_Fe.pdf) for the fermion field***. _([Wikipedia](https://en.wikipedia.org/wiki/Mathematical_formulation_of_the_Standard_Model#Fermions))_
 ```
 
 [![IMG_20240108_045902](https://github.com/eq19/maps/assets/8466209/1ded3458-09fa-4121-95af-9e380cc50392)
-](https://en.wikipedia.org/wiki/Mathematical_formulation_of_the_Standard_Model)
+](https://en.wikipedia.org/wiki/Mathematical_formulation_of_the_Standard_Model#Fermions)
 
 Symmetry breaking in Quantum Field Theory (QFT) applies to the scalar field, at first so that it can have an impact and give mass to gauge bosons and fermions.
 
@@ -1489,6 +1489,20 @@ bispinor-4 |    2    |    3    |     3     |    18     |     24
 ===========+=========+=========+===========+===========+============
      Total |    8    |   12    |    12     |    72     |     96
 ```
+
+The 96 is mathematically derived from the quark and lepton matter sector represented on the left side of the _[CERN Standard Model](https://home.cern/science/physics/standard-model)_ illustration.
+
+```note
+One qualification: the image illustrates particle flavours, not all colour and spinor components individually. The four-component bispinor representation is a mathematical description, not something directly visible in the image.
+- The value of 96 is mathematically associated with the matter sector of the Standard Model, represented by the quarks and leptons on the left side of the CERN Standard Model illustration.
+- The matter sector consists of six quark flavours and six leptons. Each quark flavour has three colour states, while the six leptons comprise three charged leptons and three neutrinos.
+
+Thus, the 96 represents the mathematical component structure of the twelve matter-particle flavours, expanded to account for quark colour multiplicity and four-component spinor representation.
+```
+
+[![physics-standard-model](https://github.com/user-attachments/assets/87edec22-c33b-4dbb-9cdf-6ce85e909ada)](https://home.cern/science/physics/standard-model)
+
+## Renormalization
 
 The greatest problem in theoretical physics is combining the general relativity with quantum mechanics. Actually it is related to a non-standard renormalization. 
 
