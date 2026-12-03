@@ -1475,7 +1475,7 @@ Bispinors are so called because ***they are constructed out of two (2) simpler c
 
 ```txt
   Fermion sector  | charged | neutrinos |   quark   | components
-    Weyl spinor   |   (c)   |    (n)    | (q=2x3x3) |  Σ(c+n+q)
+  (Weyl spinors)  |   (c)   |    (n)    | (q=2x3x3) |  Σ(c+n+q)
 ==================+=========+===========+===========+============
    left handed-1  |    3    |     3     |    18     |     24
 ------------------+---------+-----------+-----------+------------ } 48
