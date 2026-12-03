@@ -1452,19 +1452,6 @@ In order to be ***[four-spinors](https://en.wikipedia.org/wiki/Dirac_spinor#Four
 [![IMG_20240108_045902](https://github.com/eq19/maps/assets/8466209/1ded3458-09fa-4121-95af-9e380cc50392)
 ](https://en.wikipedia.org/wiki/Mathematical_formulation_of_the_Standard_Model#Fermions)
 
-Symmetry breaking in Quantum Field Theory (QFT) applies to the scalar field, at first so that it can have an impact and give mass to gauge bosons and fermions.
-
-```note
-In QFT this is currently done by manually adding an extra term to the field's self-interaction, creating the famous ***Mexican Hat*** potential well.
-- In QFT the scalar field generates _[four (4) Goldstone bosons](https://en.wikipedia.org/wiki/Goldstone_boson)_.
-- ***One (1) of the 4 turns into the Higgs boson***. Unlike popularized, the Higgs itself does not give mass to particles, but represents the symmetry broken scalar field.
-- The other three (3) Goldstone bosons are "absorbed" by the ***three (3) intermediate, electroweak bosons (W+, W-, Z), giving them an extra spin***.
-
-This (otherwise) plain and featureless "absorbtion" of the Goldstone modes in the EW field could be a reason why a complex, synergy-creating quality of the scalar field is largely unnoticed in QFT. Obviously this has the potential to become a new research challenge in physics. _([TGMResearch](http://science.trigunamedia.com/geometry-and-topology/index.htm))_
-```
-
-![sterile_neutrino_does_not_exist](https://github.com/eq19/maps/assets/8466209/116182d5-aca1-4e84-bb34-6e80d1a7d06a)
-
 It is stated that each of the 24 components is a four component bispinor. A bispinor is constructed out 2 simpler component spinor so there are ***eight (8) spinors in total***.
 
 ```note
@@ -1503,6 +1490,19 @@ Thus, the 96 represents the mathematical component structure of the twelve matte
 Fermions are the basic building blocks of all [matter](https://en.m.wikipedia.org/wiki/Matter). They are classified according to whether they interact via the [strong interaction](https://en.m.wikipedia.org/wiki/Strong_interaction) or not.
 
 ## Renormalization
+
+Symmetry breaking in Quantum Field Theory (QFT) applies to the scalar field, at first so that it can have an impact and give mass to gauge bosons and fermions.
+
+```note
+In QFT this is currently done by manually adding an extra term to the field's self-interaction, creating the famous ***Mexican Hat*** potential well.
+- In QFT the scalar field generates _[four (4) Goldstone bosons](https://en.wikipedia.org/wiki/Goldstone_boson)_.
+- ***One (1) of the 4 turns into the Higgs boson***. Unlike popularized, the Higgs itself does not give mass to particles, but represents the symmetry broken scalar field.
+- The other three (3) Goldstone bosons are "absorbed" by the ***three (3) intermediate, electroweak bosons (W+, W-, Z), giving them an extra spin***.
+
+This (otherwise) plain and featureless "absorbtion" of the Goldstone modes in the EW field could be a reason why a complex, synergy-creating quality of the scalar field is largely unnoticed in QFT. Obviously this has the potential to become a new research challenge in physics. _([TGMResearch](http://science.trigunamedia.com/geometry-and-topology/index.htm))_
+```
+
+![sterile_neutrino_does_not_exist](https://github.com/eq19/maps/assets/8466209/116182d5-aca1-4e84-bb34-6e80d1a7d06a)
 
 The greatest problem in theoretical physics is combining the general relativity with quantum mechanics. Actually it is related to a non-standard renormalization. 
 
