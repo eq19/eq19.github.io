@@ -1473,18 +1473,18 @@ Bispinors are so called because ***they are constructed out of two (2) simpler c
 ***((3+3) + 2x(3x3)) x 4 = (3 + 3 + 18) x 4 = 24 x 4 = 96 components***
 
 ```txt
-  Fermion  | spinors | charged | neutrinos |   quark   | components
-   sector  |   (s)   |   (c)   |    (n)    | (q=2x3x3) |  Σ(c+n+q)
-===========+=========+=========+===========+===========+============
-   left-1  |    2    |    3    |     3     |    18     |     24
------------+---------+---------+-----------+-----------+------------ } 48
-   left-2  |    2    |    3    |     3     |    18     |     24
-===========+=========+=========+===========+===========+===========
-  right-1  |    2    |    3    |     3     |    18     |     24
------------+---------+---------+-----------+-----------+------------ } 48
-  right-2  |    2    |    3    |     3     |    18     |     24
-===========+=========+=========+===========+===========+============
-     Total |    8    |   12    |    12     |    72     |     96
+  Fermion sector  | charged | neutrinos |   quark   | components
+                  |   (c)   |    (n)    | (q=2x3x3) |  Σ(c+n+q)
+==================+=========+===========+===========+============
+   left handed-1  |    3    |     3     |    18     |     24
+------------------+---------+-----------+-----------+------------ } 48
+   left handed-2  |    3    |     3     |    18     |     24
+==================+=========+===========+===========+===========
+  right handed-1  |    3    |     3     |    18     |     24
+------------------+---------+-----------+-----------+------------ } 48
+  right handed-2  |    3    |     3     |    18     |     24
+==================+=========+===========+===========+============
+           Total  |   12    |    12     |    72     |     96
 ```
 
 The 96 is mathematically derived from the quark and lepton matter sector represented on the left side of the _[CERN Standard Model](https://home.cern/science/physics/standard-model)_ illustration.
