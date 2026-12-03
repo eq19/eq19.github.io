@@ -1358,10 +1358,7 @@ The most general Lagrangian with massless neutrinos, one finds that the dynamics
 [![IMG_20231230_232603](https://github.com/eq19/maps/assets/8466209/2b4f5d82-d000-46f0-91ee-618ff55f01a4)](https://en.wikipedia.org/wiki/Mathematical_formulation_of_the_Standard_Model#Free_parameters)
 - The neutrino parameter values are still uncertain.
 - The value of the [vacuum energy](https://en.wikipedia.org/wiki/Vacuum_energy) (or more precisely, the [renormalization](https://en.wikipedia.org/wiki/Renormalization) scale used to calculate this energy) may also be treated as an additional free parameter.
-
-_Rearrangement of [StandardModel](https://github.com/bin-wu-phys/StandardModel/blob/master/python/manual_v2.ipynb) originally developed by [Bin Wu](https://github.com/bin-wu-phys) from [CERN](https://theory.cern/roster/wu-bin)_
-
-|6 QUARKS|no|6 LEPTONS|no|7 BOSONS|no|
+- _Rearrangement of [StandardModel](https://github.com/bin-wu-phys/StandardModel/blob/master/python/manual_v2.ipynb) originally developed by [Bin Wu](https://github.com/bin-wu-phys) from [CERN](https://theory.cern/roster/wu-bin)_|6 QUARKS|no|6 LEPTONS|no|7 BOSONS|no|
 |------|---|------|----|--|--|
 |d: Down|19|$$e^-$$: electron|13|$$H^0$$: Higgs boson|7|
 |u: Up|18|$$ν_e$$: $$e$$ neutrino|12|$$γ$$: photon|5(6)|
