@@ -1494,15 +1494,27 @@ Fermions are the basic building blocks of all [matter](https://en.m.wikipedia.or
 Symmetry breaking in Quantum Field Theory (QFT) applies to the scalar field, at first so that it can have an impact and give mass to gauge bosons and fermions.
 
 ```note
-In QFT this is currently done by manually adding an extra term to the field's self-interaction, creating the famous ***Mexican Hat*** potential well.
-- In QFT the scalar field generates _[four (4) Goldstone bosons](https://en.wikipedia.org/wiki/Goldstone_boson)_.
-- ***One (1) of the 4 turns into the Higgs boson***. Unlike popularized, the Higgs itself does not give mass to particles, but represents the symmetry broken scalar field.
-- The other three (3) Goldstone bosons are "absorbed" by the ***three (3) intermediate, electroweak bosons (W+, W-, Z), giving them an extra spin***.
-
-This (otherwise) plain and featureless "absorbtion" of the Goldstone modes in the EW field could be a reason why a complex, synergy-creating quality of the scalar field is largely unnoticed in QFT. Obviously this has the potential to become a new research challenge in physics. _([TGMResearch](http://science.trigunamedia.com/geometry-and-topology/index.htm))_
+Hypothetical right-handed neutrino fields—often linked to sterile neutrinos—are proposed quantum fields that have not been experimentally confirmed. Unlike the known active neutrinos, which only feel the weak force and gravity in their left-handed form, a right-handed neutrino field would not interact via the weak, strong, or electromagnetic forces of the Standard Model, interacting only through gravity (unless it mixes slightly with active neutrinos). _([Wikipedia](https://en.wikipedia.org/wiki/Sterile_neutrino))_
 ```
 
 ![sterile_neutrino_does_not_exist](https://github.com/eq19/maps/assets/8466209/116182d5-aca1-4e84-bb34-6e80d1a7d06a)
+
+```txt
+  Fermion sector  | charged | neutrinos  |   quark   | components
+  (Weyl spinors)  |   (c)   |    (n)     | (q=2x3x3) |  Σ(c+n+q)
+==================+=========+============+===========+============
+   left handed-1  |    3    | 3 active   |    18     |     24
+------------------+---------+------------+-----------+------------ } 48
+   left handed-2  |    3    | 3 active   |    18     |     24
+==================+=========+============+===========+===========
+  right handed-1  |    3    | 3 sterile* |    18     |     24
+------------------+---------+------------+-----------+------------ } 48
+  right handed-2  |    3    | 3 sterile* |    18     |     24
+==================+=========+============+===========+============
+           Total  |   12    |     12     |    72     |     96
+
+*Hypothetical right-handed neutrino fields, not experimentally confirmed.
+```
 
 The greatest problem in theoretical physics is combining the general relativity with quantum mechanics. Actually it is related to a non-standard renormalization. 
 
