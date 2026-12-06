@@ -1497,19 +1497,15 @@ Fermions are the basic building blocks of all [matter](https://en.m.wikipedia.or
 In the Standard Model, the weak force acts asymmetrically (chirally).
 
 ```note
-​Left-handed fermions transform as {SU}(2)_L doublets, meaning they couple directly to the charged weak bosons and participate in standard weak charged-current interactions.
-​
-Right-handed fermions transform as {SU}(2)_L singlets, meaning they do not couple to weak interactions.
-​
-For every charged fermion (charged leptons and quarks), the right-handed state still carries non-zero electric charge and/or weak hypercharge (and strong colour for quarks), so it still interacts via electromagnetism, the Z boson, and/or the strong force.
-​
-By contrast, a right-handed neutrino (\nu_R)—if it exists—has:
+- ​Left-handed fermions transform as {SU}(2)_L doublets, meaning they couple directly to the charged weak bosons and participate in standard weak charged-current interactions.
+​- Right-handed fermions transform as {SU}(2)_L singlets, meaning they do not couple to weak interactions.
+​- For every charged fermion (charged leptons and quarks), the right-handed state still carries non-zero electric charge and/or weak hypercharge (and strong colour for quarks), so it still interacts via electromagnetism, the Z boson, and/or the strong force.
+​- By contrast, a right-handed neutrino (\nu_R)—if it exists—has:
   ​- 0 electric charge,
   - ​0 weak isospin (no W^\pm coupling),
   ​- 0 strong colour charge, and
 ​  - 0 weak hypercharge (Y = 0) in the minimal assignment.
-​
-Because it carries none of the Standard Model gauge charges, it is sterile with respect to all Standard 
+​- Because it carries none of the Standard Model gauge charges, it is sterile with respect to all Standard 
 
 Model gauge forces (interacting only through gravity and via mass/Yukawa mixing with active neutrinos). That gauge-singlet / non-weakly-interacting nature is precisely why right-handed neutrinos and "sterile neutrinos" are closely connected in neutrino mass and BSM models.
 ```
