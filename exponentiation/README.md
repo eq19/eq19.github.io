@@ -1445,6 +1445,8 @@ Answer-2: 6 flavour x 3 colors x 2 types = 36 quarks
 Answer-3: 6 flavour x 3 colour x 4 bispinor = 72 quarks
 ```
 
+Thus fermion is constructed out of eight (8) spinors that brings the total of 96 components consist of ***12 charged leptons, 12 neutrinos and 72 quarks***.
+
 ```note
 In order to be ***[four-spinors](https://en.wikipedia.org/wiki/Dirac_spinor#Four-spinor_for_particles)*** like the electron and other [lepton](https://en.wikipedia.org/wiki/Lepton) components, there must be one quark component for every combination of [flavour](https://en.wikipedia.org/wiki/Flavor_(particle_physics)) and [colour](https://en.wikipedia.org/wiki/Color_charge), ***bringing the total to 24 (3 for charged leptons, 3 for neutrinos, and 2·3·3 = 18 for quarks). Each of these is a four (4) component [bispinor](https://en.wikipedia.org/wiki/Bispinor), for a total of [96 complex-valued components](https://github.com/eq19/maps/files/13796986/NEUTRINOS_Mysterious_Particles_with_Fascinating_Fe.pdf) for the fermion field***. _([Wikipedia](https://en.wikipedia.org/wiki/Mathematical_formulation_of_the_Standard_Model#Fermions))_
 ```
@@ -1452,7 +1454,7 @@ In order to be ***[four-spinors](https://en.wikipedia.org/wiki/Dirac_spinor#Four
 [![IMG_20240108_045902](https://github.com/eq19/maps/assets/8466209/1ded3458-09fa-4121-95af-9e380cc50392)
 ](https://en.wikipedia.org/wiki/Mathematical_formulation_of_the_Standard_Model#Fermions)
 
-It is stated that each of the 24 components is a four component bispinor. A bispinor is constructed out 2 simpler component spinor so there are ***eight (8) spinors in total***.
+In physics and mathematics, "chirally" means according to chirality—that is, how an object, wave, or field behaves under a mirror reflection (parity transformation) or how it splits into left-handed and right-handed parts.
 
 ```note
 Bispinors are so called because ***they are constructed out of two (2) simpler component spinors, the Weyl spinors***. Each of the two (2) component spinors transform differently under the two (2) distinct complex-conjugate spin-1/2 representations of the Lorentz group. This pairing is of fundamental importance, as it allows the represented particle to have a mass, carry a charge, and represent the flow of charge as a current, and perhaps most importantly, to carry angular momentum. _([Wikipedia](https://en.wikipedia.org/wiki/Bispinor))_
@@ -1489,15 +1491,33 @@ Thus, the 96 represents the mathematical component structure of the twelve matte
 
 Fermions are the basic building blocks of all [matter](https://en.m.wikipedia.org/wiki/Matter). They are classified according to whether they interact via the [strong interaction](https://en.m.wikipedia.org/wiki/Strong_interaction) or not.
 
-## Renormalization
+## Chirally
 
-Symmetry breaking in Quantum Field Theory (QFT) applies to the scalar field, at first so that it can have an impact and give mass to gauge bosons and fermions.
+In the Standard Model, the weak force acts asymmetrically (chirally).
+
+```note
+​Left-handed fermions transform as {SU}(2)_L doublets, meaning they couple directly to the charged weak bosons and participate in standard weak charged-current interactions.
+​
+Right-handed fermions transform as {SU}(2)_L singlets, meaning they do not couple to weak interactions.
+​
+For every charged fermion (charged leptons and quarks), the right-handed state still carries non-zero electric charge and/or weak hypercharge (and strong colour for quarks), so it still interacts via electromagnetism, the Z boson, and/or the strong force.
+​
+By contrast, a right-handed neutrino (\nu_R)—if it exists—has:
+​- 0 electric charge,
+- ​0 weak isospin (no W^\pm coupling),
+​- 0 strong colour charge, and
+​- 0 weak hypercharge (Y = 0) in the minimal assignment.
+​
+Because it carries none of the Standard Model gauge charges, it is sterile with respect to all Standard 
+
+Model gauge forces (interacting only through gravity and via mass/Yukawa mixing with active neutrinos). That gauge-singlet / non-weakly-interacting nature is precisely why right-handed neutrinos and "sterile neutrinos" are closely connected in neutrino mass and BSM models.
+```
+
+![sterile_neutrino_does_not_exist](https://github.com/eq19/maps/assets/8466209/116182d5-aca1-4e84-bb34-6e80d1a7d06a)
 
 ```note
 Hypothetical right-handed neutrino fields—often linked to sterile neutrinos—are proposed quantum fields that have not been experimentally confirmed. Unlike the known active neutrinos, which only feel the weak force and gravity in their left-handed form, a right-handed neutrino field would not interact via the weak, strong, or electromagnetic forces of the Standard Model, interacting only through gravity (unless it mixes slightly with active neutrinos). _([Wikipedia](https://en.wikipedia.org/wiki/Sterile_neutrino))_
 ```
-
-![sterile_neutrino_does_not_exist](https://github.com/eq19/maps/assets/8466209/116182d5-aca1-4e84-bb34-6e80d1a7d06a)
 
 ```txt
   Fermion sector  | charged | neutrinos  |   quark   | components
@@ -1529,8 +1549,6 @@ Due to the fact that everything is made up of sub quantum energy, the classical 
 ```
 
 [![A-lot-number-of-positive-color-charges-move-from-the-positive-charged-particle-toward-the](https://github.com/eq19/maps/assets/8466209/cab50da0-531b-4e00-a18b-89f5151fcfe4)](https://www.linkedin.com/pulse/mechanism-transform-energy-from-strong-weak-nuclear-force-javadi)
-
-Thus fermion is constructed out of eight (8) spinors that brings the total of 96 components consist of ***12 charged leptons, 12 neutrinos and 72 quarks***.
 
 ```note
 A chiral phenomenon is one that is not identical to its [mirror image](https://en.wikipedia.org/wiki/Mirror_image) (see the article on [mathematical chirality](https://en.wikipedia.org/wiki/Chirality_(mathematics))). The [spin](https://en.wikipedia.org/wiki/Spin_(physics)) of a [particle](https://en.wikipedia.org/wiki/Elementary_particle) may be used to define a handedness, or helicity, for that particle, which, in the case of a massless particle, is the same as chirality. A [symmetry transformation](https://en.wikipedia.org/wiki/Symmetry_transformation) between the two is called [parity](https://en.wikipedia.org/wiki/Parity_(physics)) transformation. Invariance under parity transformation by a [Dirac fermion](https://en.wikipedia.org/wiki/Dirac_fermion) is called chiral symmetry.
