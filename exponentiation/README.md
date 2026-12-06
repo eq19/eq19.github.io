@@ -1359,6 +1359,7 @@ The most general Lagrangian with massless neutrinos, one finds that the dynamics
 - The neutrino parameter values are still uncertain.
 - The value of the [vacuum energy](https://en.wikipedia.org/wiki/Vacuum_energy) (or more precisely, the [renormalization](https://en.wikipedia.org/wiki/Renormalization) scale used to calculate this energy) may also be treated as an additional free parameter.
 - _Rearrangement of [StandardModel](https://github.com/bin-wu-phys/StandardModel/blob/master/python/manual_v2.ipynb) originally developed by [Bin Wu](https://github.com/bin-wu-phys) from [CERN](https://theory.cern/roster/wu-bin)_
+
 |6 QUARKS|no|6 LEPTONS|no|7 BOSONS|no|
 |------|---|------|----|--|--|
 |d: Down|19|$$e^-$$: electron|13|$$H^0$$: Higgs boson|7|
