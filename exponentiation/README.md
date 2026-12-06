@@ -1504,10 +1504,10 @@ Right-handed fermions transform as {SU}(2)_L singlets, meaning they do not coupl
 For every charged fermion (charged leptons and quarks), the right-handed state still carries non-zero electric charge and/or weak hypercharge (and strong colour for quarks), so it still interacts via electromagnetism, the Z boson, and/or the strong force.
 ​
 By contrast, a right-handed neutrino (\nu_R)—if it exists—has:
-​- 0 electric charge,
-- ​0 weak isospin (no W^\pm coupling),
-​- 0 strong colour charge, and
-​- 0 weak hypercharge (Y = 0) in the minimal assignment.
+  ​- 0 electric charge,
+  - ​0 weak isospin (no W^\pm coupling),
+  ​- 0 strong colour charge, and
+​  - 0 weak hypercharge (Y = 0) in the minimal assignment.
 ​
 Because it carries none of the Standard Model gauge charges, it is sterile with respect to all Standard 
 
