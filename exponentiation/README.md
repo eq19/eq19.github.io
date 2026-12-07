@@ -1501,7 +1501,7 @@ In the Standard Model, the weak force acts asymmetrically (chirally).
 - Right-handed fermions transform as SU2_L singlets, meaning they do not couple to weak interactions.
 - For every charged fermion (charged leptons and quarks), the right-handed state still carries non-zero electric charge and/or weak hypercharge (and strong colour for quarks), so it still interacts via electromagnetism, the Z boson, and/or the strong force.
 - By contrast, a right-handed neutrino, if it exists—has:
-  ​- 0 electric charge,
+  - 0 electric charge,
   - ​0 weak isospin,
   - 0 strong colour charge, and
   - 0 weak hypercharge (Y = 0) in the minimal assignment.
