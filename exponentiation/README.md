@@ -1507,9 +1507,7 @@ Model gauge forces (interacting only through gravity and via mass/Yukawa mixing 
   - 0 strong colour charge, and
   - 0 weak hypercharge (Y = 0) in the minimal assignment.
 
-​- Because it carries none of the Standard Model gauge charges, it is sterile with respect to all Standard 
-
-That gauge-singlet / non-weakly-interacting nature is precisely why right-handed neutrinos and **sterile neutrinos** are closely connected in neutrino mass and BSM models.
+​Because it carries none of the Standard Model gauge charges, it is sterile with respect to all Standard. That gauge-singlet / non-weakly-interacting nature is precisely why right-handed neutrinos and **sterile neutrinos** are closely connected in neutrino mass and BSM models.
 ```
 
 ![sterile_neutrino_does_not_exist](https://github.com/eq19/maps/assets/8466209/116182d5-aca1-4e84-bb34-6e80d1a7d06a)
