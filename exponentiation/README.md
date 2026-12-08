@@ -1497,6 +1497,7 @@ Fermions are the basic building blocks of all [matter](https://en.m.wikipedia.or
 In the Standard Model, the weak force acts asymmetrically (chirally).
 
 ```note
+Model gauge forces (interacting only through gravity and via mass/Yukawa mixing with **active neutrinos**).
 - ​Left-handed fermions transform as SU2_L doublets, meaning they couple directly to the charged weak bosons and participate in standard weak charged-current interactions.
 - Right-handed fermions transform as SU2_L singlets, meaning they do not couple to weak interactions.
 - For every charged fermion (charged leptons and quarks), the right-handed state still carries non-zero electric charge and/or weak hypercharge (and strong colour for quarks), so it still interacts via electromagnetism, the Z boson, and/or the strong force.
@@ -1507,7 +1508,7 @@ In the Standard Model, the weak force acts asymmetrically (chirally).
   - 0 weak hypercharge (Y = 0) in the minimal assignment.
 ​- Because it carries none of the Standard Model gauge charges, it is sterile with respect to all Standard 
 
-Model gauge forces (interacting only through gravity and via mass/Yukawa mixing with active neutrinos). That gauge-singlet / non-weakly-interacting nature is precisely why right-handed neutrinos and "sterile neutrinos" are closely connected in neutrino mass and BSM models.
+That gauge-singlet / non-weakly-interacting nature is precisely why right-handed neutrinos and **sterile neutrinos** are closely connected in neutrino mass and BSM models.
 ```
 
 ![sterile_neutrino_does_not_exist](https://github.com/eq19/maps/assets/8466209/116182d5-aca1-4e84-bb34-6e80d1a7d06a)
