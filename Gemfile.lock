@@ -258,8 +258,8 @@ GEM
     openssl (3.2.4)
     pathutil (0.16.2)
       forwardable-extended (~> 2.6)
-    prism (2.1.0)
-    prism (2.1.0-x64-mingw-ucrt)
+    prism (2.2.0)
+    prism (2.2.0-x64-mingw-ucrt)
     public_suffix (5.1.1)
     racc (1.8.1)
     rb-fsevent (0.11.2)
@@ -388,8 +388,8 @@ CHECKSUMS
   octokit (4.25.1) sha256=c02092ee82dcdfe84db0e0ea630a70d32becc54245a4f0bacfd21c010df09b96
   openssl (3.2.4) sha256=0696b94d6d514af36833f428aacc8ea5b43ffb278e6ec62ac4b3698f22a50158
   pathutil (0.16.2) sha256=e43b74365631cab4f6d5e4228f812927efc9cb2c71e62976edcb252ee948d589
-  prism (2.1.0) sha256=1c0a7c6dea0e93183390fb123f007564dbe663198e2f86ad87204151147601f3
-  prism (2.1.0-x64-mingw-ucrt) sha256=9cd54b1d4f645cb89fc28d17b7a35e7bdc018e1c93a1d499b09d37f14498235f
+  prism (2.2.0) sha256=34e8bfae4d247e14d24e21b3db8486745d3e6683582d5103ceff6372f674d1c1
+  prism (2.2.0-x64-mingw-ucrt) sha256=588a630a95f764d5deaf1180789c2b2b548c7065b843eb457dfe5109725fd6fb
   public_suffix (5.1.1) sha256=250ec74630d735194c797491c85e3c6a141d7b5d9bd0b66a3fa6268cf67066ed
   racc (1.8.1) sha256=4a7f6929691dbec8b5209a0b373bc2614882b55fc5d2e447a21aaa691303d62f
   rb-fsevent (0.11.2) sha256=43900b972e7301d6570f64b850a5aa67833ee7d87b458ee92805d56b7318aefe
