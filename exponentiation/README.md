@@ -1456,7 +1456,7 @@ In order to be ***[four-spinors](https://en.wikipedia.org/wiki/Dirac_spinor#Four
 [![IMG_20240108_045902](https://github.com/eq19/maps/assets/8466209/1ded3458-09fa-4121-95af-9e380cc50392)
 ](https://en.wikipedia.org/wiki/Mathematical_formulation_of_the_Standard_Model#Fermions)
 
-In physics and mathematics, "chirally" means according to chirality—that is, how an object, wave, or field behaves under a mirror reflection (parity transformation) or how it splits into left-handed and right-handed parts.
+In physics and mathematics, "chirally" means according to chirality—that is, how it splits into left-handed and right-handed parts.
 
 ```note
 Bispinors are so called because ***they are constructed out of two (2) simpler component spinors, the Weyl spinors***. Each of the two (2) component spinors transform differently under the two (2) distinct complex-conjugate spin-1/2 representations of the Lorentz group. This pairing is of fundamental importance, as it allows the represented particle to have a mass, carry a charge, and represent the flow of charge as a current, and perhaps most importantly, to carry angular momentum. _([Wikipedia](https://en.wikipedia.org/wiki/Bispinor))_
@@ -1495,7 +1495,7 @@ Fermions are the basic building blocks of all [matter](https://en.m.wikipedia.or
 
 ## Chirally
 
-In the Standard Model, the weak force acts asymmetrically (chirally).
+In the Standard Model, the weak force acts asymmetrically (chirally). It is how an object, wave, or field behaves under a mirror reflection (parity transformation.
 
 ```note
 Model gauge forces (interacting only through gravity and via mass/Yukawa mixing with **active neutrinos**).
@@ -1507,12 +1507,13 @@ Model gauge forces (interacting only through gravity and via mass/Yukawa mixing 
   - ​0 weak isospin,
   - 0 strong colour charge, and
   - 0 weak hypercharge (Y = 0) in the minimal assignment.
-- Because it carries none of the Standard Model gauge charges, it is sterile with respect to all Standard. 
 
 That gauge-singlet / non-weakly-interacting nature is precisely why right-handed neutrinos and **sterile neutrinos** are closely connected in neutrino mass and BSM models.
 ```
 
 ![sterile_neutrino_does_not_exist](https://github.com/eq19/maps/assets/8466209/116182d5-aca1-4e84-bb34-6e80d1a7d06a)
+
+Because it carries none of the Standard Model gauge charges, **it is sterile** with respect to all Standard. 
 
 ```note
 Hypothetical right-handed neutrino fields—often linked to sterile neutrinos—are proposed quantum fields that have not been experimentally confirmed. Unlike the known active neutrinos, which only feel the weak force and gravity in their left-handed form, a right-handed neutrino field would not interact via the weak, strong, or electromagnetic forces of the Standard Model, interacting only through gravity (unless it mixes slightly with active neutrinos). _([Wikipedia](https://en.wikipedia.org/wiki/Sterile_neutrino))_
