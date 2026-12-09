@@ -1462,7 +1462,7 @@ In physics and mathematics, "chirally" means according to chirality—that is, h
 Bispinors are so called because ***they are constructed out of two (2) simpler component spinors, the Weyl spinors***. Each of the two (2) component spinors transform differently under the two (2) distinct complex-conjugate spin-1/2 representations of the Lorentz group. This pairing is of fundamental importance, as it allows the represented particle to have a mass, carry a charge, and represent the flow of charge as a current, and perhaps most importantly, to carry angular momentum. _([Wikipedia](https://en.wikipedia.org/wiki/Bispinor))_
 ```
 
-\(96 = 24_{L_1} + 24_{L_2} + 24_{R_1} + 24_{R_2}\)
+$$96 = 24_{L_1} + 24_{L_2} + 24_{R_1} + 24_{R_2}$$
 
 ```txt
   Fermion sector  | charged | neutrinos |   quark   | components
