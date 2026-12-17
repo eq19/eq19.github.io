@@ -166,13 +166,8 @@ jobs:
 
     ## ✔️ Completeness status
     needs: lexering
+    if: ${{ always() }}
     runs-on: ${{ matrix.config.os }}
-    if: >-
-      ${{ !cancelled() &&
-        (needs.lexering.result == 'success' ||
-         (inputs.RUN_MODE == 'MEC30' &&
-          inputs.BYPASS_LEXERING == 'true')
-      ) }}
     continue-on-error: ${{ matrix.config.jobs_id == 3 && true || false }}
     name: "parsering (${{ matrix.config.os }}, ${{ matrix.config.display_id }})"
 
