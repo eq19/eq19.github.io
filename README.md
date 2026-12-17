@@ -673,6 +673,23 @@ The Weak bosons interact with both Leptons and Quarks, these are responsible for
 
 [![physics-standard-model](https://github.com/user-attachments/assets/87edec22-c33b-4dbb-9cdf-6ce85e909ada)](https://home.cern/science/physics/standard-model)
 
+The boson, photon and gravity forces are assigned to ***30, 31 and 32***. Gluon force and exchange are assigned to ***33 and 34*** which are then standing as the ***[lexer](https://eq19.github.io/multiplication/#assigning-a-lexer)*** and ***[parser](https://eq19.github.io/exponentiation/#parsering-structure)***.
+
+```note
+***There are 8 different types of [tiny particles](https://en.wikipedia.org/wiki/Elementary_particle), or 'states', that we can find in a special kind of space that has 6 dimensions*** and involves both real and imaginary numbers. These particles include:
+- ***The Higgs field***, which doesn't spin and is represented by 0.
+- ***Fermions***, which are particles like electrons, having a spin of plus or minus a half.
+- ***Bosons***, like photons, which have a spin of plus or minus 1.
+- ***Anti-fermions***, which are like fermions but have a spin of plus or minus two-thirds.
+- ***The graviton***, believed to be responsible for gravity, with a spin of 2.
+
+***In a diagram at the top left, this 6-dimensional space is shown to be curved***. In another diagram at the bottom right, we see two waves that are perpendicular to each other, representing the motion of a particle in a 'Dirac harmonic oscillator' – a concept in quantum mechanics. _([Physics In History](https://twitter.com/PhysInHistory/status/1739158977089274165))_
+```
+
+***19 + 18 + 102 = 37 + 102 = 139 = 34th prime = (40 - 6)the prime***
+
+[![exponentiation zones](https://user-images.githubusercontent.com/8466209/200024664-afc433a0-5f7f-4ec1-9bfc-77d672817fed.png)](https://github.com/eq19)
+
 This scheme goes to the unification of 11s with 7s to 18s meanwhile the 11th it self behave as residual by the 5th minor hexagon between the ***[30 to 36' cells](https://eq19.github.io/exponentiation/#fundamental-forces)***.
 
 ```tip
@@ -693,23 +710,6 @@ According to the [Standard Model](https://en.wikipedia.org/wiki/Standard_Model_o
 ***36th prime - 30th prime = 151 - 113 = 1 + 37***
 
 ![Defining the Prime Hexagon](https://user-images.githubusercontent.com/8466209/282279534-a448cd09-3d5e-4006-a84d-2574f7ed85c3.png)
-
-The boson, photon and gravity forces are assigned to ***30, 31 and 32***. Gluon force and exchange are assigned to ***33 and 34*** which are then standing as the ***[lexer](https://eq19.github.io/multiplication/#assigning-a-lexer)*** and ***[parser](https://eq19.github.io/exponentiation/#parsering-structure)***.
-
-```note
-***There are 8 different types of [tiny particles](https://en.wikipedia.org/wiki/Elementary_particle), or 'states', that we can find in a special kind of space that has 6 dimensions*** and involves both real and imaginary numbers. These particles include:
-- ***The Higgs field***, which doesn't spin and is represented by 0.
-- ***Fermions***, which are particles like electrons, having a spin of plus or minus a half.
-- ***Bosons***, like photons, which have a spin of plus or minus 1.
-- ***Anti-fermions***, which are like fermions but have a spin of plus or minus two-thirds.
-- ***The graviton***, believed to be responsible for gravity, with a spin of 2.
-
-***In a diagram at the top left, this 6-dimensional space is shown to be curved***. In another diagram at the bottom right, we see two waves that are perpendicular to each other, representing the motion of a particle in a 'Dirac harmonic oscillator' – a concept in quantum mechanics. _([Physics In History](https://twitter.com/PhysInHistory/status/1739158977089274165))_
-```
-
-***19 + 18 + 102 = 37 + 102 = 139 = 34th prime = (40 - 6)the prime***
-
-[![exponentiation zones](https://user-images.githubusercontent.com/8466209/200024664-afc433a0-5f7f-4ec1-9bfc-77d672817fed.png)](https://github.com/eq19)
 
 This lead to a consequence of _[SU(5) grand unification](https://github.com/eq19/maps/files/14394752/MWmassShiftTalk.pdf)_ ***(assigned to 35)*** showing a complex scalar Higgs boson of 24 gauge groups _[observe mass of W boson](https://www.sciencedirect.com/science/article/pii/S0370269322004403)_ ***(assigned to 36)***.
 
