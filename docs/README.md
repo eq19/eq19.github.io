@@ -515,7 +515,7 @@ Beyond. World Scientific, 2004](https://user-images.githubusercontent.com/364416
 The Weak bosons interact with both Leptons and Quarks, these are responsible for the Weak nuclear forces. The exchange of photon is responsible for the Electromagnetic Force.
 ```
 
-[![physics-standard-model](https://github.com/user-attachments/assets/87edec22-c33b-4dbb-9cdf-6ce85e909ada)](https://home.cern/science/physics/standard-model)
+[![unification_of_forces](https://github.com/user-attachments/assets/82b3a000-9db5-412d-b2dc-dbe9d7856272)](https://en.wikipedia.org/wiki/Standard_Model#Fundamental_interactions)
 
 The boson, photon and gravity forces are assigned to ***30, 31 and 32***. Gluon force and exchange are assigned to ***33 and 34*** which are then standing as the ***[lexer](https://eq19.github.io/multiplication/#assigning-a-lexer)*** and ***[parser](https://eq19.github.io/exponentiation/#parsering-structure)***.
 
