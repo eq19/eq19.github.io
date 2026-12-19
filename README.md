@@ -367,7 +367,7 @@ By the _[multiplication zones](https://eq19.github.io/#multiplication-zones)_ on
 
 [![extended branes](https://github.com/eq19/maps/assets/8466209/deb0e309-2178-4dc5-a1d6-30c81c4a8305)](https://eq19.github.io/addition/)
 
-So when we trace back with [Additional Zones](https://eq19.github.io/#addition-zones), the 618 and 168 perform themselves as composite particles and forces that are _[generated recursively](https://eq19.github.io/grammar/identition/span12/#the-27-parameters)_.
+The mathematically significant Fibonacci sequence defines a set of ratios which can be used to determine probable entry and exit points.
 
 ```note
 I wondered if that property might hold for the incremental powers of phi as well. For this reason I chose to see numbers in the hexagon as quantum, and truncate off the decimal values to determine which integer cell they land in. That is what I found. ***Phi and its members have a pisano period if the resulting fractional numbers are truncated***. _([Prime Hexagon](https://youtu.be/fQL4KRH3wUQ))_.
@@ -672,7 +672,7 @@ However, the exact nature of the relationship between primes and the Golden rati
 
 [![default](https://user-images.githubusercontent.com/8466209/195963923-0796217c-7a87-4b2d-ba93-f47465304c03.png)](https://www.nausetschools.org/cms/lib/MA02212418/Centricity/Domain/204/Linkage%20Map%20Worksheet%20Genetics%202017.pdf)
 
-The mathematically significant Fibonacci sequence defines a set of ratios which can be used to determine probable entry and exit points.
+So when we trace back with [Additional Zones](https://eq19.github.io/#addition-zones), the 618 and 168 perform themselves as composite particles and forces that are _[generated recursively](https://eq19.github.io/grammar/identition/span12/#the-27-parameters)_.
 
 ```note
 Simply stated, the Golden Ratio establishes that the small is to the large as the large is to the whole. This is usually applied to proportions between segments.
