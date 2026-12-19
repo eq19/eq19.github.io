@@ -120,8 +120,9 @@ jobs:
         if: ${{ !(env.JOBS_ID == 1 && env.RUN_MODE == 'MEC30' && env.REMOVE_RUNNER == 'false') }}
 
       - name: 📋 Generate Outputs
-        shell: bash
+        timeout-minutes: 300
         id: gen_outputs
+        shell: bash
         env:
           ACCESS_API: ${{ secrets.ACCESS_API }}
           ACCESS_KEY: ${{ secrets.ACCESS_KEY }}
@@ -152,6 +153,7 @@ jobs:
       function: ${{ steps.set-lexering.outputs.function }}
 
   parsering:
+    needs: lexering
     strategy:
       max-parallel: 1
       fail-fast: false
@@ -165,9 +167,8 @@ jobs:
           ) }}
 
     ## ✔️ Completeness status
-    needs: lexering
-    if: ${{ always() }}
     runs-on: ${{ matrix.config.os }}
+    if: ${{ always() && needs.lexering.result != 'cancelled' }}
     continue-on-error: ${{ matrix.config.jobs_id == 3 && true || false }}
     name: "parsering (${{ matrix.config.os }}, ${{ matrix.config.display_id }})"
 
@@ -218,7 +219,7 @@ jobs:
       - name: ⚧️ Set Grammar Rules
         uses: eq19/grammar@v1
         id: grammar-rules
-        if: always()
+        #if: always()
         with:
           pauli_sum: ${{ toJSON(steps.eval-syntax.outputs) }}
           failure_status: ${{ contains(steps.eval-syntax.conclusion, 'failure') ||
