@@ -183,7 +183,7 @@ Below is the list of primes spin along with their position, the polarity of the 
 997, 3, 1, -3
 ```
 
-Including the 1st (2) and 2nd prime (3) all together will have a total of ***168 primes***. The number of 168 it self is in between 39th (167) and 40th prime (173).
+Including the 1st (2) and 2nd prime (3) all together will have a total of ***168 primes***. The number of 168 itself is in between 39th (167) and 40th prime (173).
 
 ```tip
 The number of primes less than or equal to a thousand (π(1000) = 168) equals the number of hours in a week (7 * 24 = 168).
@@ -538,7 +538,7 @@ This behaviour finaly brings us to a suggestion that the spin in the prime hexag
 
 ```note
 By our project the spin will be generated from 18's on the gist so it will cover five (5) unique functions that behave as ***one (1) central plus four (4) zones***.
-- This scheme will be implemented to all of the 168 repositories as bilateral way (***in-out***) depend on their postion on the system. So along with the gist it self then there shall be `1 + 168 = 169` units of 1685 root functions. Each of functions has their own model. Those models will be organized per IREE's plan below:[![IREE Architecture](https://github.com/user-attachments/assets/fdcf5ccd-3f08-454e-8f6c-cad1a8aae35d)](https://github.com/iree-org/iree/tree/main/compiler/src/iree/compiler)
+- This scheme will be implemented to all of the 168 repositories as bilateral way (***in-out***) depend on their postion on the system. So along with the gist itself then there shall be `1 + 168 = 169` units of 1685 root functions. Each of functions has their own model. Those models will be organized per IREE's plan below:[![IREE Architecture](https://github.com/user-attachments/assets/fdcf5ccd-3f08-454e-8f6c-cad1a8aae35d)](https://github.com/iree-org/iree/tree/main/compiler/src/iree/compiler)
 - [IREE (Intermediate Representation Execution Environment)](https://iree.dev/) is an MLIR-based _[end-to-end](https://github.com/eq19/eq19.github.io/actions)_ compiler and runtime that lowers **Machine Learning (ML)** models to a [unified](https://github.com/saforem2/l2hmc?tab=readme-ov-file) IR that scales up to meet the needs of the datacenter and down to satisfy the constraints and special considerations of mobile and edge deployments.
 
 From what we have learned about segregating spin candidates, we can demonstrate that they compile additively in perfect progression, completing an infinite sequence of circles (multiples of 30 and 360) which is inline with the behaviour of MEC30.
@@ -548,7 +548,7 @@ From what we have learned about segregating spin candidates, we can demonstrate 
 
 ![IMG_20231221_074421](https://github.com/eq19/maps/assets/8466209/1e7dc443-b7d8-44d9-8da0-5fe50dd7ee70)
 
-This scheme goes to the unification of 11s with 7s to 18s meanwhile the 11th it self behave as residual by the 5th minor hexagon between the ***[30 to 36' cells](https://eq19.github.io/exponentiation/#fundamental-forces)***.
+This scheme goes to the unification of 11s with 7s to 18s meanwhile the 11th itself behave as residual by the 5th minor hexagon between the ***[30 to 36' cells](https://eq19.github.io/exponentiation/#fundamental-forces)***.
 
 ```tip
 An overview of the various families of elementary and composite particles, and their interactions. Fermions are on the left, and Bosons are on the right.
@@ -607,7 +607,7 @@ During this interchange, the two 16-plets will be crossing over and farther apar
 
 ## Identition Zones
 
-By our project the rotation as above is iterated back into [Additional Zones](https://eq19.github.io/#addition-zones). This process brings the concept of ***higher dimensions*** that lead into successive _[Golden ratio](https://en.wikipedia.org/wiki/Golden_ratio)_.
+By our project the rotation as above is iterated back into [Addition Zones](https://eq19.github.io/#addition-zones). This process brings the concept of ***higher dimensions*** that lead into successive _[Golden ratio](https://en.wikipedia.org/wiki/Golden_ratio)_.
 
 ```tip
 The _[Klein bottle](https://en.wikipedia.org/wiki/Klein_bottle)_ is in someways a 3D version of the [Mobius strip](https://en.wikipedia.org/wiki/M%C3%B6bius_strip). Even though it exists in 3 dimensions, to make a true one you need to “fold through” the ***[4th dimension](https://en.wikipedia.org/wiki/Four-dimensional_space)***. Suppose for clarification that we adopt time as that fourth dimension.
@@ -672,7 +672,7 @@ However, the exact nature of the relationship between primes and the Golden rati
 
 [![default](https://user-images.githubusercontent.com/8466209/195963923-0796217c-7a87-4b2d-ba93-f47465304c03.png)](https://www.nausetschools.org/cms/lib/MA02212418/Centricity/Domain/204/Linkage%20Map%20Worksheet%20Genetics%202017.pdf)
 
-So when we trace back with [Additional Zones](https://eq19.github.io/#addition-zones), the 618 and 168 perform themselves as composite particles and forces that are _[generated recursively](https://eq19.github.io/grammar/identition/span12/#the-27-parameters)_.
+So when we trace back with [Addition Zones](https://eq19.github.io/#addition-zones), the 618 and 168 perform themselves as composite particles and forces that are _[generated recursively](https://eq19.github.io/grammar/identition/span12/#the-27-parameters)_.
 
 ```note
 Simply stated, the Golden Ratio establishes that the small is to the large as the large is to the whole. This is usually applied to proportions between segments.
