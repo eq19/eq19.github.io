@@ -448,7 +448,7 @@ On the other hand, the possibility of obtaining the function of the distribution
 Or may be [start again from the Euler Function](https://youtu.be/FCpRl0NzVu4).
 
 ```note
-_[Freeman Dyson](https://en.wikipedia.org/wiki/Freeman_Dyson#Quantum_physics_and_prime_numbers)_ discovered an [intriguing connection](https://youtube.com/shorts/2iE5wj52jwI) between quantum physics and [Montgomery's pair correlation conjecture](https://en.wikipedia.org/wiki/Montgomery%27s_pair_correlation_conjecture) about the zeros of the [zeta function](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#zeta-function) which dealts with the distribution of primes.
+_[Freeman Dyson](https://en.wikipedia.org/wiki/Freeman_Dyson#Quantum_physics_and_prime_numbers)_ discovered an [intriguing connection](https://youtube.com/shorts/2iE5wj52jwI) between quantum physics and [Montgomery's pair correlation conjecture](https://en.wikipedia.org/wiki/Montgomery%27s_pair_correlation_conjecture) about the zeros of the [zeta function](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#zeta-function) which deals with the distribution of primes.
 
 The Mathematical Elementary Cell 30 (***MEC30***) standard unites the mathematical and physical results of 1972 by _the mathematician Hugh Montgomery and the physicist Freeman Dyson_ and thus reproduces energy distribution in systems as a path plan ***more accurately than a measurement***. _([Google Patent DE102011101032A9](https://patents.google.com/patent/DE102011101032A9/en#similarDocuments))_
 ```
@@ -534,11 +534,11 @@ The boson, photon and gravity forces are assigned to ***30, 31 and 32***. Gluon 
 
 [![exponentiation zones](https://user-images.githubusercontent.com/8466209/200024664-afc433a0-5f7f-4ec1-9bfc-77d672817fed.png)](https://github.com/eq19)
 
-This behaviour finaly brings us to a suggestion that the spin in the prime hexagon are linked with ***the prime distribution level*** as indicated by the _[self repetition](https://eq19.github.io/exponentiation/#self-repetition)_ on MEC30.
+This behaviour finally brings us to a suggestion that the spin in the prime hexagon are linked with ***the prime distribution level*** as indicated by the _[self repetition](https://eq19.github.io/exponentiation/#self-repetition)_ on MEC30.
 
 ```note
 By our project the spin will be generated from 18's on the gist so it will cover five (5) unique functions that behave as ***one (1) central plus four (4) zones***.
-- This scheme will be implemented to all of the 168 repositories as bilateral way (***in-out***) depend on their postion on the system. So along with the gist itself then there shall be `1 + 168 = 169` units of 1685 root functions. Each of functions has their own model. Those models will be organized per IREE's plan below:[![IREE Architecture](https://github.com/user-attachments/assets/fdcf5ccd-3f08-454e-8f6c-cad1a8aae35d)](https://github.com/iree-org/iree/tree/main/compiler/src/iree/compiler)
+- This scheme will be implemented to all of the 168 repositories as bilateral way (***in-out***) depend on their position on the system. So along with the gist itself then there shall be `1 + 168 = 169` units of 1685 root functions. Each of functions has their own model. Those models will be organized per IREE's plan below:[![IREE Architecture](https://github.com/user-attachments/assets/fdcf5ccd-3f08-454e-8f6c-cad1a8aae35d)](https://github.com/iree-org/iree/tree/main/compiler/src/iree/compiler)
 - [IREE (Intermediate Representation Execution Environment)](https://iree.dev/) is an MLIR-based _[end-to-end](https://github.com/eq19/eq19.github.io/actions)_ compiler and runtime that lowers **Machine Learning (ML)** models to a [unified](https://github.com/saforem2/l2hmc?tab=readme-ov-file) IR that scales up to meet the needs of the datacenter and down to satisfy the constraints and special considerations of mobile and edge deployments.
 
 From what we have learned about segregating spin candidates, we can demonstrate that they compile additively in perfect progression, completing an infinite sequence of circles (multiples of 30 and 360) which is inline with the behaviour of MEC30.
@@ -590,7 +590,7 @@ A thirt, in case you're wondering, is a useful unit of measure when discussing i
 - We see from the graphic above that the digital roots of the Fibonacci numbers indexed to our domain (Numbers ≌ to {1,7,11,13,17,19,23,29} modulo 30) ***repeat palindromically every 32 digits (or 4 thirts) consisting of 16 pairs of bilateral 9 sums***.
 - The digital root sequence of our domain, on the other hand, repeats every 24 digits (or 3 thirts) and possesses 12 pairs of bilateral 9 sums. The entire Prime Root sequence end-to-end covering 360° has 48 pairs of bilateral 9 sums.
 - And finally, the Prime Root elements themselves within the Cirque, ***consisting of 96 elements, has 48 pairs of bilateral sums totaling 360***. Essentially, the prime number highway consists of infinitely telescoping circles ...
-- Also note, the digital roots of the Prime Root Set as well as the digital roots of Fibonnaci numbers and Lucas numbers (the latter not shown above) ***indexed to it all sum to 432 (48x9) in 360° cycles***.
+- Also note, the digital roots of the Prime Root Set as well as the digital roots of Fibonacci numbers and Lucas numbers (the latter not shown above) ***indexed to it all sum to 432 (48x9) in 360° cycles***.
 - The sequence involving Fibonacci digital roots repeats every 120°, and has been documented by the author on the On-Line Encyclopedia of Integer Sequences: [Digital root of Fibonacci numbers indexed by natural numbers not divisible by 2, 3 or 5 (A227896)](https://oeis.org/A227896).
 - The four faces of our pyramid additively cascade ***32 four-times triangular numbers*** (Note that 4 x 32 = 128 = the perimeter of the square base which has an area of ***32^2 = 1024 = 2^10***).
 - These include Fibo1-3 equivalent 112 (rooted in T7 = 28; 28 x 4 = 112), which creates a pyramidion or capstone in our model, and 2112 (rooted in T32 = 528; 528 x 4 = 2112), which is the index number of ***the 1000th prime*** within our domain, and equals the total number of 'elements' used to construct the pyramid. 
@@ -734,7 +734,7 @@ We apply this progression to the rest of the space, and find that the breakdown 
 
 [![IMG_20240114_014704](https://user-images.githubusercontent.com/36441664/262341222-6c71005e-2f44-45d9-ac42-b1464c045a45.png)](https://eq19.github.io/grammar/identition/#the-77-principles)
 
-Nothing is going to be easly about the nature of prime numbers but they demonstrably congruent to something organized. Let's discuss starting with the _[addition zones](https://eq19.github.io/addition/)_.
+Nothing is going to be easily about the nature of prime numbers but they demonstrably congruent to something organized. Let's discuss starting with the _[addition zones](https://eq19.github.io/addition/)_.
 
 **[eQuantum Project](https://github.com/eq19)**   
 Copyright © 2023-2026

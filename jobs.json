@@ -2,21 +2,21 @@
   "total_count": 2,
   "jobs": [
     {
-      "id": 156126906096,
-      "run_id": 50598164950,
+      "id": 156135282915,
+      "run_id": 50448425427,
       "workflow_name": "COmpendium of RElations: MEC30",
       "head_branch": "v0",
-      "run_url": "https://api.github.com/repos/ZeroWeak/workterms/actions/runs/50598164950",
-      "run_attempt": 1,
-      "node_id": "CR_kwDOHzd0f88AAAAkWeOG8A",
-      "head_sha": "a2abcaa134d23ad0926f389dff5cc685ea6fd72b",
-      "url": "https://api.github.com/repos/ZeroWeak/workterms/actions/jobs/156126906096",
-      "html_url": "https://github.com/ZeroWeak/workterms/actions/runs/50598164950/job/156126906096",
+      "run_url": "https://api.github.com/repos/ZeroWeak/workterms/actions/runs/50448425427",
+      "run_attempt": 4,
+      "node_id": "CR_kwDOHzd0f88AAAAkWmNY4w",
+      "head_sha": "8188274ee7327ce2a567d275c6ddb513f9f28cf2",
+      "url": "https://api.github.com/repos/ZeroWeak/workterms/actions/jobs/156135282915",
+      "html_url": "https://github.com/ZeroWeak/workterms/actions/runs/50448425427/job/156135282915",
       "status": "completed",
       "conclusion": "success",
-      "created_at": "2026-12-20T07:47:07Z",
-      "started_at": "2026-12-20T07:47:14Z",
-      "completed_at": "2026-12-20T07:48:02Z",
+      "created_at": "2026-12-20T08:16:55Z",
+      "started_at": "2026-12-20T08:17:01Z",
+      "completed_at": "2026-12-20T08:17:49Z",
       "name": "lexering (ubuntu-latest, 1)",
       "steps": [
         {
@@ -24,98 +24,98 @@
           "status": "completed",
           "conclusion": "success",
           "number": 1,
-          "started_at": "2026-12-20T07:47:15Z",
-          "completed_at": "2026-12-20T07:47:36Z"
+          "started_at": "2026-12-20T08:17:01Z",
+          "completed_at": "2026-12-20T08:17:25Z"
         },
         {
           "name": "📥 Checkout",
           "status": "completed",
           "conclusion": "success",
           "number": 2,
-          "started_at": "2026-12-20T07:47:36Z",
-          "completed_at": "2026-12-20T07:47:37Z"
+          "started_at": "2026-12-20T08:17:25Z",
+          "completed_at": "2026-12-20T08:17:26Z"
         },
         {
           "name": "⚙️ Build Maps",
           "status": "completed",
           "conclusion": "success",
           "number": 3,
-          "started_at": "2026-12-20T07:47:37Z",
-          "completed_at": "2026-12-20T07:48:00Z"
+          "started_at": "2026-12-20T08:17:26Z",
+          "completed_at": "2026-12-20T08:17:47Z"
         },
         {
           "name": "🪂 Feed Mapping",
           "status": "completed",
           "conclusion": "skipped",
           "number": 4,
-          "started_at": "2026-12-20T07:48:00Z",
-          "completed_at": "2026-12-20T07:48:00Z"
+          "started_at": "2026-12-20T08:17:47Z",
+          "completed_at": "2026-12-20T08:17:47Z"
         },
         {
           "name": "🏃‍♂️ Lexering Runner",
           "status": "completed",
           "conclusion": "skipped",
           "number": 5,
-          "started_at": "2026-12-20T07:48:00Z",
-          "completed_at": "2026-12-20T07:48:00Z"
+          "started_at": "2026-12-20T08:17:47Z",
+          "completed_at": "2026-12-20T08:17:47Z"
         },
         {
           "name": "📋 Generate Outputs",
           "status": "completed",
           "conclusion": "skipped",
           "number": 6,
-          "started_at": "2026-12-20T07:48:00Z",
-          "completed_at": "2026-12-20T07:48:00Z"
+          "started_at": "2026-12-20T08:17:47Z",
+          "completed_at": "2026-12-20T08:17:47Z"
         },
         {
           "name": "Post ⚙️ Build Maps",
           "status": "completed",
           "conclusion": "success",
           "number": 11,
-          "started_at": "2026-12-20T07:48:00Z",
-          "completed_at": "2026-12-20T07:48:00Z"
+          "started_at": "2026-12-20T08:17:47Z",
+          "completed_at": "2026-12-20T08:17:47Z"
         },
         {
           "name": "Post 📥 Checkout",
           "status": "completed",
           "conclusion": "success",
           "number": 12,
-          "started_at": "2026-12-20T07:48:00Z",
-          "completed_at": "2026-12-20T07:48:00Z"
+          "started_at": "2026-12-20T08:17:47Z",
+          "completed_at": "2026-12-20T08:17:47Z"
         },
         {
           "name": "Complete job",
           "status": "completed",
           "conclusion": "success",
           "number": 13,
-          "started_at": "2026-12-20T07:48:00Z",
-          "completed_at": "2026-12-20T07:48:00Z"
+          "started_at": "2026-12-20T08:17:47Z",
+          "completed_at": "2026-12-20T08:17:47Z"
         }
       ],
-      "check_run_url": "https://api.github.com/repos/ZeroWeak/workterms/check-runs/156126906096",
+      "check_run_url": "https://api.github.com/repos/ZeroWeak/workterms/check-runs/156135282915",
       "labels": [
         "ubuntu-latest"
       ],
-      "runner_id": 1000030810,
-      "runner_name": "GitHub Actions 1000030810",
+      "runner_id": 1000030813,
+      "runner_name": "GitHub Actions 1000030813",
       "runner_group_id": 0,
       "runner_group_name": "GitHub Actions"
     },
     {
-      "id": 156126906263,
-      "run_id": 50598164950,
+      "id": 156135283117,
+      "run_id": 50448425427,
       "workflow_name": "COmpendium of RElations: MEC30",
       "head_branch": "v0",
-      "run_url": "https://api.github.com/repos/ZeroWeak/workterms/actions/runs/50598164950",
-      "run_attempt": 1,
-      "node_id": "CR_kwDOHzd0f88AAAAkWeOHlw",
-      "head_sha": "a2abcaa134d23ad0926f389dff5cc685ea6fd72b",
-      "url": "https://api.github.com/repos/ZeroWeak/workterms/actions/jobs/156126906263",
-      "html_url": "https://github.com/ZeroWeak/workterms/actions/runs/50598164950/job/156126906263",
+      "run_url": "https://api.github.com/repos/ZeroWeak/workterms/actions/runs/50448425427",
+      "run_attempt": 4,
+      "node_id": "CR_kwDOHzd0f88AAAAkWmNZrQ",
+      "head_sha": "8188274ee7327ce2a567d275c6ddb513f9f28cf2",
+      "url": "https://api.github.com/repos/ZeroWeak/workterms/actions/jobs/156135283117",
+      "html_url": "https://github.com/ZeroWeak/workterms/actions/runs/50448425427/job/156135283117",
       "status": "in_progress",
       "conclusion": null,
-      "created_at": "2026-12-20T07:47:07Z",
-      "started_at": "2026-12-20T07:48:04Z",
+      "created_at": "2026-12-20T08:16:55Z",
+      "started_at": "2026-12-20T08:17:53Z",
       "completed_at": null,
       "name": "lexering (macos-15-intel, 2)",
       "steps": [
@@ -124,23 +124,23 @@
           "status": "completed",
           "conclusion": "success",
           "number": 1,
-          "started_at": "2026-12-20T07:48:05Z",
-          "completed_at": "2026-12-20T07:48:52Z"
+          "started_at": "2026-12-20T08:17:54Z",
+          "completed_at": "2026-12-20T08:18:38Z"
         },
         {
           "name": "📥 Checkout",
           "status": "completed",
           "conclusion": "success",
           "number": 2,
-          "started_at": "2026-12-20T07:48:52Z",
-          "completed_at": "2026-12-20T07:48:57Z"
+          "started_at": "2026-12-20T08:18:38Z",
+          "completed_at": "2026-12-20T08:18:43Z"
         },
         {
           "name": "⚙️ Build Maps",
           "status": "in_progress",
           "conclusion": null,
           "number": 3,
-          "started_at": "2026-12-20T07:48:57Z",
+          "started_at": "2026-12-20T08:18:43Z",
           "completed_at": null
         },
         {
@@ -184,12 +184,12 @@
           "completed_at": null
         }
       ],
-      "check_run_url": "https://api.github.com/repos/ZeroWeak/workterms/check-runs/156126906263",
+      "check_run_url": "https://api.github.com/repos/ZeroWeak/workterms/check-runs/156135283117",
       "labels": [
         "macos-15-intel"
       ],
-      "runner_id": 1000030811,
-      "runner_name": "GitHub Actions 1000030811",
+      "runner_id": 1000030814,
+      "runner_name": "GitHub Actions 1000030814",
       "runner_group_id": 0,
       "runner_group_name": "GitHub Actions"
     }
