@@ -466,7 +466,7 @@ Euler's identity is considered to be an exemplar of deep mathematical beauty as 
 Therefore the total files that inherited from this scheme will be `1 + 7 + 29 = 37` files including [one (1) main page](https://eq19.github.io). Where the `6 x 6 = 36` should behave as a central. 
 
 ```tip
-The finiteness position of Euler's identity by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://eq19.github.io/addition/file02.html#true-prime-pairs)_ so that all number would belongs together with [their own identitities](https://eq19.github.io/identition/). 
+The finiteness position of Euler's identity by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://eq19.github.io/addition/file02.html#true-prime-pairs)_ so that all number would belongs together with [their own identities](https://eq19.github.io/identition/). 
 ```
 
 ***102 + 7 = 109 = 29th prime = (10th prime)th prime***
@@ -493,7 +493,7 @@ This results in a fundamental causal relation to the primes, systemically the pr
 The cyclic behaviors of MEC30 are represented by the pure numerical of the 8 × 8 square product positions that sets continues infinitely.
 
 ```note
-In this one system, represented as an icon, we can see the distribution profile of the prime numbersas well as their products via a chessboard-like model in Fig. 4. This fundamental chewing
+In this one system, represented as an icon, we can see the distribution profile of the prime numbers as well as their products via a chessboard-like model in Fig. 4. This fundamental chewing
 - We show the connection in the MEC 30 mathematically and precisely in the table Fig. 13. The organization of this table is based on the well-known idea of Christian Goldbach.
 - That every even number from the should be the sum of two prime numbers. From now on we call all pairs of prime numbers without “1”, 2, 3, 5 Goldbach couples.
 
