@@ -443,7 +443,7 @@ The solution is not only to prove Re(z)= 1/2 but also to calculate ways for the 
 
 [![Riemann hypothesis](https://user-images.githubusercontent.com/8466209/218374273-729fee09-5480-4fb3-a3a6-0dc050bdbe26.png)](https://www.claymath.org/news/millennium-prize-problems-update/)
 
-On the other hand, the possibility of obtaining the function of the distribution of prime numbers shall go backwards since it needs significant studies to be traced.
+On the other hand, the possibility of obtaining the function of the distribution of prime numbers shall go backwards since [it needs significant studies to be traced](https://youtu.be/tuFLvWqGaKo).
 
 Or may be [start again from the Euler Function](https://youtu.be/FCpRl0NzVu4).
 
