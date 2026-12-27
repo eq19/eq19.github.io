@@ -199,9 +199,11 @@ It is a taxicab number, and is variously known as Ramanujan's number and the Ram
 
 [![Ramanujan-Hardy number](https://user-images.githubusercontent.com/36441664/103107461-173c2b00-4671-11eb-962c-da7e9eab022e.png)](https://en.wikipedia.org/wiki/1729_(number))
 
-These three (3) numbers are [twin primes](https://en.wikipedia.org/wiki/Twin_prime). We called the pairs as _[True Prime Pairs](https://eq19.github.io/addition/spin1/)_. Our scenario is mapping the distribution out of these pairs by taking the symmetrical behaviour of 36 as the smallest power (greater than 1) which is not a prime power.
+The three (3) prime factors of 1729, namely 7, 13 and 19, are the upper members of three [twin prime](https://en.wikipedia.org/wiki/Twin_prime) pairs: (5, 7), (11, 13) and (17, 19). We call these three pairs the _[True Prime Pairs](https://eq19.github.io/addition/spin1/)_.
 
 ```tip
+Our scenario is mapping the distribution out of these pairs by taking the symmetrical behaviour of 36 as the smallest power (greater than 1) which is not a prime power.
+
 It is the sum of the fourth pair of [twin-primes](https://en.wikipedia.org/wiki/Twin_prime) ([17](https://en.wikipedia.org/wiki/17_(number)) + [19](https://en.wikipedia.org/wiki/19_(number))) _([Wikipedia!](https://en.wikipedia.org/wiki/36_(number)))_.
 ```
 
@@ -337,8 +339,8 @@ The tessellating field of equilateral triangles fills with numbers, with spin or
 ```note
 Prime numbers are numbers that have only 2 factors: 1 and themselves.
 - For example, the first 5 prime numbers are 2, 3, 5, 7, and 11. By contrast, numbers with more than 2 factors are called composite numbers.
-- 1 is not a prime number because it can not be divided by any other integer except for 1 and itself. The only factor of 1 is 1.
-- On the other hand, 1 is also not a composite number because it can not be divided by any other integer except for 1 and itself.
+- 1 is not a prime number because it has only one factor (1 itself), while a prime number must have exactly 2 factors.
+- On the other hand, 1 is also not a composite number because it does not have more than 2 factors.
 
 In conclusion, the number 1 is neither prime nor composite.
 ```
@@ -477,11 +479,10 @@ By our project, these 37 files are located within _[the wiki of main repository]
 
 ```note
 In this one system, reproduced as an icon, we can show the distribution profile of the primes as well as their products over a checkerboard-like model in Fig. 4.
-- We show this fundamental causal relationship in the MEC 30 mathematically accurate in the table Fig. 13, The organization of this table is based on the well-known idea of Christian Goldbach. That every even number should consist of the sum of two primes.
-- All pairs of prime numbers without "1", 2, 3, 5, we call henceforth Goldbach pairs. The MEC 30 transforms this idea of Christian Goldbach into the structure of a numerical double-strand, into an opposing member of the MEC 30 scale.
-- We call this double strand a convolution, which results in an opposite arrangement. It represents the natural vibration, thus also the redundant vibrations in the energy transfer. In Fig. 6, for example, in the graph, the even number 60 is folded. At folding of the even number 60 6 result in 8 prime pairs.
-- In this case, among the 8 pairs of prime pairs there are only 6 Goldbach pairs. 2 prime positions in the prime position pairs carry products of the factors "1 × 1" and 7 × 7. Thus, 2 prime pairs do not fulfill the requirements of the Goldbach pairs. In general, any even number larger than 30 can be represented graphically within a cycle (MEC 30) as a specific cyclic convolution. This characteristic convolution of the even numbers is a fundamental test element in the numerical table. The result Even the even numbers to infinity occupy a fixed position within the 30s system MEC 30. The even numbers thus have 15 positions: 30/2 = 15 even positions of the MEC 30.
-- There are therefore only 15 even positions for all even numbers to infinity. Every even number has a specific convolution due to its position in the 30s system. First, we have to determine the positions of the even numbers in the 30s system to make them one in the following Fig. 7 attributable to the 15 specific folds.
+- We show this fundamental causal relationship in the MEC30 mathematically accurate in the table Fig. 13, The organization of this table is based on the well-known idea of Christian Goldbach. That every even number should consist of the sum of two primes.
+- All pairs of prime numbers without "1", 2, 3, 5, we call henceforth Goldbach pairs. The MEC30 transforms this idea of Christian Goldbach into the structure of a numerical double-strand, into an opposing member of the MEC30 scale.
+
+We call this double strand a convolution, which results in an opposite arrangement. It represents the natural vibration, thus also the redundant vibrations in the energy transfer. In Fig. 6, for example, in the graph, the even number 60 is folded. At folding of the even number 60 6 result in 8 prime pairs.
 ```
 
 ![](https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png)
@@ -493,11 +494,11 @@ This results in a fundamental causal relation to the primes, systemically the pr
 The cyclic behaviors of MEC30 are represented by the pure numerical of the 8 × 8 square product positions that sets continues infinitely.
 
 ```note
-In this one system, represented as an icon, we can see the distribution profile of the prime numbers as well as their products via a chessboard-like model in Fig. 4. This fundamental chewing
-- We show the connection in the MEC 30 mathematically and precisely in the table Fig. 13. The organization of this table is based on the well-known idea of Christian Goldbach.
-- That every even number from the should be the sum of two prime numbers. From now on we call all pairs of prime numbers without “1”, 2, 3, 5 Goldbach couples.
+In this case, among the 8 pairs of prime pairs there are only 6 Goldbach pairs. 2 prime positions in the prime position pairs carry products of the factors "1 × 1" and 7 × 7. Thus, 2 prime pairs do not fulfill the requirements of the Goldbach pairs.
+- In general, any even number larger than 30 can be represented graphically within a cycle (MEC30) as a specific cyclic convolution. This characteristic convolution of the even numbers is a fundamental test element in the numerical table. The result Even the even numbers to infinity occupy a fixed position within the 30s system MEC30. The even numbers thus have 15 positions: 30/2 = 15 even positions of the MEC30.
+- There are therefore only 15 even positions for all even numbers to infinity. Every even number has a specific convolution due to its position in the 30s system. First, we have to determine the positions of the even numbers in the 30s system to make them one in the following Fig. 7 attributable to the 15 specific folds.
 
-The MEC 30 transforms this idea from Christian Goldbach into the structure of a numerical double strand, into an opposite link of the MEC 30 scale. _([MEC 30 - pdf](https://patentimages.storage.googleapis.com/6f/e3/f0/b8f7292f1f2749/DE102011101032A9.pdf))_
+The MEC30 transforms this idea from Christian Goldbach into the structure of a numerical double strand, into an opposite link of the MEC30 scale. _([MEC30 - pdf](https://patentimages.storage.googleapis.com/6f/e3/f0/b8f7292f1f2749/DE102011101032A9.pdf))_
 ```
 
 [![MEC30 Square](https://user-images.githubusercontent.com/36441664/262213707-63aa0a64-cf7d-4fb7-9f1a-f3d1ba805643.png)](https://eq19.github.io/addition/#77s-structure)
@@ -510,7 +511,7 @@ The SM was basically developed in the 1970s. It describes the electromagnetic, w
 - The relative strengths of the four basic forces vary with distance, and, hence, energy is needed to probe small distances.[![T. Morii, C.S. Lim, and S.N. Mukherjee. The Physics of the Standard Model and
 Beyond. World Scientific, 2004](https://user-images.githubusercontent.com/36441664/89119081-a172cf80-d4d5-11ea-9bd2-35e95f419f30.jpg)](https://github.com/eq19/maps/files/13793234/the-physics-of-the-standard-model-and-beyond.pdf)
 - [The (3) layers](https://github.com/eq19/eq19/blob/v1/.github/entrypoint/artifact/python/manual_v2.ipynb) represents generation in the _[particle objects](https://github.com/eq19/eq19/blob/v1/.github/entrypoint/artifact/python/manual_v2.ipynb)_ of flavor that counts ***six (6) flavours of [quarks](https://en.wikipedia.org/wiki/Quark)*** and ***six (6) flavours of [leptons](https://en.wikipedia.org/wiki/Lepton)***.[![The Standard Model of Particle Physics](https://github.com/eq19/maps/assets/8466209/9ebbb332-7818-496f-a50e-7beb707fc644)](https://www.researchgate.net/figure/The-Standard-Model-of-particle-physics-with-Higgs-boson-at-the-center-includes-fractional_fig1_381292998)
-- The newly discovered Higgs Boson interacts with all the Quarks and the first group of Leptons (electron, muon and tau) providing them with their mass. The neutrinos which are the other Leptons originally were thought to have zero mass, but recent discoveries argue that this is not the case.[![fundamental interaction in nature](https://user-images.githubusercontent.com/8466209/284403402-a0ba27e5-1964-46c2-b7d8-72758eb0944d.png)](https://en.wikipedia.org/wiki/Talk:Standard_Model/Archive_2#Error_in_diagram,_proposed_replacement)
+- The Higgs boson, discovered in 2012, interacts with all the quarks and the first group of Leptons (electron, muon and tau) providing them with their mass. The neutrinos which are the other Leptons originally were thought to have zero mass, but recent discoveries argue that this is not the case.[![fundamental interaction in nature](https://user-images.githubusercontent.com/8466209/284403402-a0ba27e5-1964-46c2-b7d8-72758eb0944d.png)](https://en.wikipedia.org/wiki/Talk:Standard_Model/Archive_2#Error_in_diagram,_proposed_replacement)
 
 The Weak bosons interact with both Leptons and Quarks, these are responsible for the Weak nuclear forces. The exchange of photon is responsible for the Electromagnetic Force.
 ```
@@ -520,14 +521,16 @@ The Weak bosons interact with both Leptons and Quarks, these are responsible for
 The boson, photon and gravity forces are assigned to ***30, 31 and 32***. Gluon force and exchange are assigned to ***33 and 34*** which are then standing as the ***[lexer](https://eq19.github.io/multiplication/#assigning-a-lexer)*** and ***[parser](https://eq19.github.io/exponentiation/#parsering-structure)***.
 
 ```note
-***There are 8 different types of [tiny particles](https://en.wikipedia.org/wiki/Elementary_particle), or 'states', that we can find in a special kind of space that has 6 dimensions*** and involves both real and imaginary numbers. These particles include:
-- ***The Higgs field***, which doesn't spin and is represented by 0.
-- ***Fermions***, which are particles like electrons, having a spin of plus or minus a half.
-- ***Bosons***, like photons, which have a spin of plus or minus 1.
-- ***Anti-fermions***, which are like fermions but have a spin of plus or minus two-thirds.
-- ***The graviton***, believed to be responsible for gravity, with a spin of 2.
+***Elementary particles can be sorted by their [spin](https://en.wikipedia.org/wiki/Spin_(physics))***, an intrinsic property that only takes fixed values. Here are five kinds of particle, sorted by spin:
+- ***The Higgs field***, a field that doesn't spin and is represented by 0.
+- ***Fermions***, matter particles like electrons, with a spin of plus or minus a half.
+- ***Bosons***, force carriers like photons, with a spin of plus or minus 1.
+- ***Anti-fermions***, the antimatter partners of fermions, which have the same spin of plus or minus a half.
+- ***The graviton***, a hypothetical particle believed to be responsible for gravity, with a spin of 2.
 
-***In a diagram at the top left, this 6-dimensional space is shown to be curved***. In another diagram at the bottom right, we see two waves that are perpendicular to each other, representing the motion of a particle in a 'Dirac harmonic oscillator' – a concept in quantum mechanics. _([Physics In History](https://twitter.com/PhysInHistory/status/1739158977089274165))_
+The original post describes these as states of a special 6-dimensional space that involves both real and imaginary numbers and is shown to be curved. A second diagram shows two perpendicular waves with a phase offset, representing the motion of a particle in a 'Dirac harmonic oscillator' – a concept in quantum mechanics. This relates to 'Zitterbewegung', the rapid, jittery motion of particles in quantum mechanics. _([Physics In History](https://twitter.com/PhysInHistory/status/1739158977089274165), diagram by Rjowsey)_
+
+***Editor's note:*** the post mentions 8 states but lists only 5 kinds of particle, and it gives anti-fermions a spin of two-thirds, which is not a value found in the Standard Model.
 ```
 
 ***19 + 18 + 102 = 37 + 102 = 139 = 34th prime = (40 - 6)the prime***
