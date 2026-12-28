@@ -71,8 +71,8 @@ jobs:
       matrix:
         config:
           - { os: ubuntu-latest, jobs_id: 1 }
-          - { os: macos-latest, jobs_id: 2 }
-          #- { os: macos-15-intel, jobs_id: 2 }
+          #- { os: macos-latest, jobs_id: 2 }
+          - { os: macos-15-intel, jobs_id: 2 }
 
     runs-on: ${{ matrix.config.os }}
     continue-on-error: ${{ matrix.config.jobs_id != 1 }}
