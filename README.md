@@ -202,7 +202,7 @@ It is a taxicab number, and is variously known as Ramanujan's number and the Ram
 The three (3) prime factors of 1729, namely 7, 13 and 19, are the upper members of three [twin prime](https://en.wikipedia.org/wiki/Twin_prime) pairs: (5, 7), (11, 13) and (17, 19).
 
 ```tip
-We call these three pairs the _[True Prime Pairs](https://eq19.github.io/addition/spin1/)_. Our scenario is mapping the distribution out of these pairs by taking the symmetrical _([behaviour of 36](https://en.wikipedia.org/wiki/36_(number)))_ as the smallest perfect power (greater than 1) which is not a prime power. It is the sum of the fourth pair of [twin-primes](https://en.wikipedia.org/wiki/Twin_prime) ([17](https://en.wikipedia.org/wiki/17_(number)) + [19](https://en.wikipedia.org/wiki/19_(number))).
+We call these three pairs the _[True Prime Pairs](https://eq19.github.io/addition/spin1/)_. Our scenario is mapping the distribution out of these pairs by taking the symmetrical _[behaviour of 36](https://en.wikipedia.org/wiki/36_(number))_ as the smallest perfect power (greater than 1) which is not a prime power. It is the sum of the fourth pair of [twin-primes](https://en.wikipedia.org/wiki/Twin_prime) ([17](https://en.wikipedia.org/wiki/17_(number)) + [19](https://en.wikipedia.org/wiki/19_(number))).
 ```
 
 ```
