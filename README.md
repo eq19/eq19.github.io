@@ -360,7 +360,14 @@ Similarly, I have a six colored dice in the form of the hexagon.  If I take a kn
 So there would be the empty spaces for `18 - 7 = 11` numbers. By our project these spaces will be _[unified](https://eq19.github.io/exponentiation/#god-particle)_ by all of the eleven (11) members of ***[identition zones](https://eq19.github.io/identition/)***.
 
 ```tip
-By the _[multiplication zones](https://eq19.github.io/#multiplication-zones)_ onwards we will discuss how this reversal behaviour is converting the 11 dimensions to `7 x 11 = 77` partitions.
+The 7 and 12 are already in the menu. Exponentiation reuses the 7 Addition pages without the first one, giving 6. Identition reuses the 12 Multiplication pages without the first one, giving 11. That is a clear, consistent rule, and it matches our 18 − 7 = 11.
+
+- Addition Zone: simply 3+4=7
+- Multiplication Zone: simply 3x4=12
+- Exponentiation Zone: expand the 7
+- Identition Zone: expand the 12
+
+So altogether will remain be 19. By the _[multiplication zones](https://eq19.github.io/#multiplication-zones)_ onwards we will discuss how this reversal behaviour is converting the 11 dimensions to `7 x 11 = 77` partitions.
 ```
 
 ***(11x7) + (29+11) + (25+6) + (11+7) + (4+1) = 77+40+31+18+5 = 171***
@@ -727,7 +734,7 @@ The three (3) layers represent the generations in the [Standard Model](https://e
 We apply this progression to the rest of the space, and find that the breakdown of the three (3) generations are fit into our four (4) zones as we have discussed.
 
 ```tip
-{{ site.github.latest_release.body }}
+{{ site.github.oldest_release.body }}
 ```
 
 ***π(1000) - loop(1,30) - loop(31,36) = 168 - 29 - 25 = 114 = π(1 + 618)***
