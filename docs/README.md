@@ -734,7 +734,9 @@ The three (3) layers represent the generations in the [Standard Model](https://e
 We apply this progression to the rest of the space, and find that the breakdown of the three (3) generations are fit into our four (4) zones as we have discussed.
 
 ```tip
-{{ site.data.oldest_release.body }}
+{% assign val = 1 %}
+{% assign version = 0 | minus: val %}
+{{ site.data.release[version].body  }}
 ```
 
 ***π(1000) - loop(1,30) - loop(31,36) = 168 - 29 - 25 = 114 = π(1 + 618)***
