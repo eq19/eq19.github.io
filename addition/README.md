@@ -21,10 +21,6 @@ The most obvious interesting feature of proceeding this prime hexagon, the numbe
 Each time a prime number is encountered, the spin or ‘wall preference’ is switched. So, from the first cell, exit from 2’s left side. This sets the spin to left and the next cell is 3, a prime, so switches to right. 4 is not prime and continues right. 5 is prime, so switch to left and so on. _([HexSpin](https://www.hexspin.com/defining-the-prime-hexagon/))_
 ```
 
-[![First steps of the prime hexagon, 2 to 7](https://github.com/user-attachments/assets/8b3ea4e4-f2ac-4f7c-acdb-5cf1222bf678)](https://www.hexspin.com/defining-the-prime-hexagon/)
-
-The picture shows the first steps, _2 → 3 → 4 → 5 → 6 → 7_, with the primes in red. Each number has a **position** on the hexagon and a **spin** (its direction of rotation). 
-
 ```php
 0 (1, 1) blue_0  ◄--- 0
 1 (1, 1) blue_1
@@ -253,9 +249,13 @@ The next prime, 19, is the first page of the Multiplication zone.
 
 ![](https://user-images.githubusercontent.com/36441664/274093531-0878e3e5-6be3-448e-9ad4-3b34523c1e9c.jpg)
 
+Therefore we count each part of [The Standard Model](https://home.cern/science/physics/standard-model) at its own level: ***3 forces*** (right), ***4 degrees*** of freedom of the Higgs field (center), and ***6 + 6 flavours*** of quarks and leptons (left), giving a total of 19.
+
 ```danger
 This is an exploratory idea and still a work in progress. The links between this structure and physics have not been established.
 ```
+
+[![physics-standard-model](https://github.com/user-attachments/assets/87edec22-c33b-4dbb-9cdf-6ce85e909ada)](https://home.cern/science/physics/standard-model)
 
 The integers are placed one by one on a triangular grid. The path they follow is governed by the primes, and gradually closes into a hexagonal structure. As the number line winds about toward infinity, bending around prime numbers, it never exits the ***24 cells***.
 
@@ -362,9 +362,9 @@ We now place integers sequentially into the lattice with a simple rule: ***Each 
 So, from the first cell, exit from 2’s left side. This sets the spin to left and the next cell is 3, a prime, so switches to right. 4 is not prime and continues right. 5 is prime, so switch to left and so on. ***There are twists and turns until 19 abuts 2***. _([HexSpin](https://www.hexspin.com/defining-the-prime-hexagon/))_
 ```
 
-[![Defining the Prime Hexagon](https://github.com/eq19/maps/assets/8466209/36aeac77-ecb2-4c94-b2ea-fe0f8b7e391c)](https://www.hexspin.com/defining-the-prime-hexagon/)
+[![First steps of the prime hexagon, 2 to 7](https://github.com/user-attachments/assets/8b3ea4e4-f2ac-4f7c-acdb-5cf1222bf678)](https://www.hexspin.com/defining-the-prime-hexagon/)
 
-This coordinate scheme directly exposes the mechanical origin of the "4 groups" metric and the physical boundary that creates the bottleneck at position 30.
+The picture shows the first steps, _2 → 3 → 4 → 5 → 6 → 7_, with the primes in red. Each number has a **position** on the hexagon and a **spin** (its direction of rotation). 
 
 ```note
 When we look at the architecture of numbers, we aren’t just stacking digits—we are following a strict geometric blueprint. To understand why our foundational baseline splits into four distinct groups, we can look at a simple mathematical rule hidden inside the early number line.
