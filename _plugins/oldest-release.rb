@@ -4,7 +4,7 @@ require "json"
 require "uri"
 
 Jekyll::Hooks.register :site, :post_read do |site|
-  repo = ENV["TARGET_REPOSITORY"]
+  repo = site.config["repository"]
   next unless repo
 
   uri = URI("https://api.github.com/repos/#{repo}/releases?per_page=100")
