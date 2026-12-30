@@ -11,48 +11,205 @@ Addition is the form of an expression set equal to zero as the ***additive ident
 
 {% include list.liquid all=true %}
 
-By the _[Euler's identity](https://eq19.github.io/#eulers-identity)_ this addition should form as one (1) unit of an object originated by the 18s structure. For further on let's call this unit as ***the base unit***.
+The **Addition zone** covers points of the _[18s structure](https://eq19.github.io/#addition-zones)_. It is where the prime hexagon sets off, and it lays the base for the multiplication, exponentiation and identition zones.
 
-The **Addition zone** covers points **1–18** of the structure. It is where the prime hexagon sets off, and it lays the base for the multiplication, exponentiation and identition zones.
+## The 24 Cells Hexagon
 
-## The prime hexagon
-
-The integers are placed one by one on a triangular grid. The path they follow is governed by the primes, and gradually closes into a hexagonal structure.
-
-<!-- replace HEXAGON_IMAGE_URL with the link to the 2–7 hexagon picture -->
-![First steps of the prime hexagon, 2 to 7](HEXAGON_IMAGE_URL)
-
-The picture shows the first steps, _2 → 3 → 4 → 5 → 6 → 7_, with the primes in red. Each number has a **position** on the hexagon and a **spin** (its direction of rotation).
+The most obvious interesting feature of proceeding this prime hexagon, the number line begins to coil upon itself, is it confines all numbers of primes spin!
 
 ```note
-The prime hexagon is taken from [tsgallion/prime-hexagon](https://github.com/tsgallion/prime-hexagon).
+Each time a prime number is encountered, the spin or ‘wall preference’ is switched. So, from the first cell, exit from 2’s left side. This sets the spin to left and the next cell is 3, a prime, so switches to right. 4 is not prime and continues right. 5 is prime, so switch to left and so on. _([HexSpin](https://www.hexspin.com/defining-the-prime-hexagon/))_
 ```
 
-## Marked points
+[![First steps of the prime hexagon, 2 to 7](https://github.com/user-attachments/assets/8b3ea4e4-f2ac-4f7c-acdb-5cf1222bf678)](https://www.hexspin.com/defining-the-prime-hexagon/)
 
-Some points return to a starting state of the hexagon, labelled _blue_0_ or _cyan_0_. eQuantum uses them as the borders of its web structure.
+The picture shows the first steps, _2 → 3 → 4 → 5 → 6 → 7_, with the primes in red. Each number has a **position** on the hexagon and a **spin** (its direction of rotation). 
 
-| Point | State  | Role in the structure        |
-|------:|:-------|:-----------------------------|
-|     0 | blue_0 | start                        |
-|    18 | cyan_0 | end of Addition              |
-|    30 | blue_0 | end of Multiplication        |
-|    36 | cyan_0 | end of Exponentiation        |
-|   102 | blue_0 | end of Identition            |
-|   168 | cyan_0 | number of primes below 1000  |
+```php
+0 (1, 1) blue_0  ◄--- 0
+1 (1, 1) blue_1
+2 (1, 1) blue_2
+3 (1, 1) blue_3
+4 (1, 1) blue_4
+5 (2, 1) purple_5
+6 (2, 1) purple_0
+7 (3, 1) red_1
+8 (3, 1) red_2
+9 (3, 1) red_3
+10 (3, 1) red_4
+11 (4, 1) yellow_5
+12 (4, 1) yellow_0
+13 (5, 1) green_1
+14 (5, 1) green_2
+15 (5, 1) green_3
+16 (5, 1) green_4
+17 (0, 1) cyan_5
+18 (0, 1) cyan_0  ◄---  18
+-----
+19 (1, 1) blue_1
+20 (1, 1) blue_2
+21 (1, 1) blue_3
+22 (1, 1) blue_4
+23 (2, 1) purple_5
+24 (2, 1) purple_0
+25 (2, 1) purple_1
+26 (2, 1) purple_2
+27 (2, 1) purple_3
+28 (2, 1) purple_4
+29 (2, -1) blue_5
+30 (2, -1) blue_0  ◄--- 30
+-----
+31 (1, -1) cyan_1
+32 (1, -1) cyan_2
+33 (1, -1) cyan_3
+34 (1, -1) cyan_4
+35 (1, -1) cyan_5
+36 (1, -1) cyan_0  ◄--- 36
+-----
+37 (1, 1) blue_1
+38 (1, 1) blue_2
+39 (1, 1) blue_3
+40 (1, 1) blue_4
+41 (2, 1) purple_5
+42 (2, 1) purple_0
+43 (3, 1) red_1
+44 (3, 1) red_2
+45 (3, 1) red_3
+46 (3, 1) red_4
+47 (4, 1) yellow_5
+48 (4, 1) yellow_0
+49 (4, 1) yellow_1
+50 (4, 1) yellow_2
+51 (4, 1) yellow_3
+52 (4, 1) yellow_4
+53 (4, -1) red_5
+54 (4, -1) red_0
+55 (4, -1) red_1
+56 (4, -1) red_2
+57 (4, -1) red_3
+58 (4, -1) red_4
+59 (4, 1) yellow_5
+60 (4, 1) yellow_0
+61 (5, 1) green_1
+62 (5, 1) green_2
+63 (5, 1) green_3
+64 (5, 1) green_4
+65 (5, 1) green_5
+66 (5, 1) green_0
+67 (5, -1) yellow_1
+68 (5, -1) yellow_2
+69 (5, -1) yellow_3
+70 (5, -1) yellow_4
+71 (4, -1) red_5
+72 (4, -1) red_0
+73 (3, -1) purple_1
+74 (3, -1) purple_2
+75 (3, -1) purple_3
+76 (3, -1) purple_4
+77 (3, -1) purple_5
+78 (3, -1) purple_0
+79 (3, 1) red_1
+80 (3, 1) red_2
+81 (3, 1) red_3
+82 (3, 1) red_4
+83 (4, 1) yellow_5
+84 (4, 1) yellow_0
+85 (4, 1) yellow_1
+86 (4, 1) yellow_2
+87 (4, 1) yellow_3
+88 (4, 1) yellow_4
+89 (4, -1) red_5
+90 (4, -1) red_0
+91 (4, -1) red_1
+92 (4, -1) red_2
+93 (4, -1) red_3
+94 (4, -1) red_4
+95 (4, -1) red_5
+96 (4, -1) red_0
+97 (3, -1) purple_1
+98 (3, -1) purple_2
+99 (3, -1) purple_3
+100 (3, -1) purple_4
+101 (2, -1) blue_5
+102 (2, -1) blue_0  ◄--- 102
+-----
+103 (1, -1) cyan_1
+104 (1, -1) cyan_2
+105 (1, -1) cyan_3
+106 (1, -1) cyan_4
+107 (0, -1) green_5
+108 (0, -1) green_0
+109 (5, -1) yellow_1
+110 (5, -1) yellow_2
+111 (5, -1) yellow_3
+112 (5, -1) yellow_4
+113 (4, -1) red_5
+114 (4, -1) red_0
+115 (4, -1) red_1
+116 (4, -1) red_2
+117 (4, -1) red_3
+118 (4, -1) red_4
+119 (4, -1) red_5
+120 (4, -1) red_0
+121 (4, -1) red_1
+122 (4, -1) red_2
+123 (4, -1) red_3
+124 (4, -1) red_4
+125 (4, -1) red_5
+126 (4, -1) red_0
+127 (3, -1) purple_1
+128 (3, -1) purple_2
+129 (3, -1) purple_3
+130 (3, -1) purple_4
+131 (2, -1) blue_5
+132 (2, -1) blue_0  ◄---  132
+-----
+133 (2, -1) blue_1
+134 (2, -1) blue_2
+135 (2, -1) blue_3
+136 (2, -1) blue_4
+137 (2, 1) purple_5
+138 (2, 1) purple_0
+139 (3, 1) red_1
+140 (3, 1) red_2
+141 (3, 1) red_3
+142 (3, 1) red_4
+143 (3, 1) red_5
+144 (3, 1) red_0
+145 (3, 1) red_1
+146 (3, 1) red_2
+147 (3, 1) red_3
+148 (3, 1) red_4
+149 (4, 1) yellow_5
+150 (4, 1) yellow_0
+151 (5, 1) green_1
+152 (5, 1) green_2
+153 (5, 1) green_3
+154 (5, 1) green_4
+155 (5, 1) green_5
+156 (5, 1) green_0
+157 (5, -1) yellow_1
+158 (5, -1) yellow_2
+159 (5, -1) yellow_3
+160 (5, -1) yellow_4
+161 (5, -1) yellow_5
+162 (5, -1) yellow_0
+163 (5, 1) green_1
+164 (5, 1) green_2
+165 (5, 1) green_3
+166 (5, 1) green_4
+167 (0, 1) cyan_5
+168 (0, 1) cyan_0  ◄--- 168=π(1000)
+```
 
-## Web structure
+And it is the fact that 168 divided by 24 is ***exactly seven (7)***.
 
-| Zone           | Points | Arithmetic | Meaning            |
-|:---------------|:------:|:----------:|:-------------------|
-| Addition       |  1–18  | 3 + 4 = 7  | the base           |
-| Multiplication | 19–30  | 3 × 4 = 12 | 12 spins           |
-| Exponentiation | 31–36  |            | expands the 7      |
-| Identition     | 37–102 |            | expands the 12     |
+```tip
+The number of primes less than or equal to a thousand [`π(1000) = 168`](https://eq19.github.io/addition/#prime-hexagon) equals the number of hours in a week [`24 × 7 = 168`](https://eq19.github.io/#addition-zones). The tessellating field of equilateral triangles fills with numbers, with spin orientation flipping with each prime number encountered, creating ***three (3)*** minor hexagons.
+```
 
-Together, the base of Addition (7) and Multiplication (12) gives **19**.
+[![Euler Partition](https://github.com/eq19/maps/assets/8466209/b73fec0f-1798-4679-bbc2-ed6060484543)](https://eq19.github.io/identition/#euler-partition)
 
-## Pages of the Addition zone
 
 There are seven primes below 18, and each one opens a page. Following the pattern _3 + 4_, they fall into two groups.
 
@@ -68,33 +225,39 @@ There are seven primes below 18, and each one opens a page. Following the patter
 
 The other **11** points (1, 4, 6, 8, 9, 10, 12, 14, 15, 16 and 18) are not primes: _18 − 7 = 11_.
 
+| Point | State  | Role in the structure        |
+|------:|:-------|:-----------------------------|
+|     0 | blue_0 | start                        |
+|    18 | cyan_0 | end of Addition              |
+|    30 | blue_0 | end of Multiplication        |
+|    36 | cyan_0 | end of Exponentiation        |
+|   102 | blue_0 | first part of Identition     |
+|   132 | blue_0 | second part of Identition    |
+|   168 | cyan_0 | number of primes below 1000  |
+
+Some points return to a starting state of the hexagon, labelled _blue_0_ or _cyan_0_. eQuantum uses them as the borders of its web structure.
+
+| Zone           | Points | Arithmetic | Meaning            |
+|:---------------|:------:|:----------:|:-------------------|
+| Addition       |  1–18  | 3 + 4 = 7  | the base           |
+| Multiplication | 19–30  | 3 × 4 = 12 | 12 spins           |
+| Exponentiation | 31–36  |            | expands the 7      |
+| Identition     | 37–168 |            | expands the 12     |
+
+Together, the base of Addition (7) and Multiplication (12) gives **19**.
+
+
 ```tip
 The next prime, 19, is the first page of the Multiplication zone.
 ```
+
+![](https://user-images.githubusercontent.com/36441664/274093531-0878e3e5-6be3-448e-9ad4-3b34523c1e9c.jpg)
 
 ```danger
 This is an exploratory idea and still a work in progress. The links between this structure and physics have not been established.
 ```
 
-## The 24 Cells Hexagon
-
-The most obvious interesting feature of proceeding this prime hexagon, the number line begins to coil upon itself, is it confines all numbers of primes spin!
-
-```note
-Each time a prime number is encountered, the spin or ‘wall preference’ is switched. So, from the first cell, exit from 2’s left side. This sets the spin to left and the next cell is 3, a prime, so switches to right. 4 is not prime and continues right. 5 is prime, so switch to left and so on. _([HexSpin](https://www.hexspin.com/defining-the-prime-hexagon/))_
-```
-
-[![Defining the Prime Hexagon](https://github.com/user-attachments/assets/8b3ea4e4-f2ac-4f7c-acdb-5cf1222bf678)](https://www.hexspin.com/defining-the-prime-hexagon/)
-
-And it is the fact that 168 divided by 24 is ***exactly seven (7)***.
-
-```tip
-The number of primes less than or equal to a thousand [`π(1000) = 168`](https://eq19.github.io/addition/#prime-hexagon) equals the number of hours in a week [`24 × 7 = 168`](https://eq19.github.io/#addition-zones). The tessellating field of equilateral triangles fills with numbers, with spin orientation flipping with each prime number encountered, creating ***three (3)*** minor hexagons.
-```
-
-[![Euler Partition](https://github.com/eq19/maps/assets/8466209/b73fec0f-1798-4679-bbc2-ed6060484543)](https://eq19.github.io/identition/#euler-partition)
-
-As the number line winds about toward infinity, bending around prime numbers, it never exits the ***24 cells***.
+The integers are placed one by one on a triangular grid. The path they follow is governed by the primes, and gradually closes into a hexagonal structure. As the number line winds about toward infinity, bending around prime numbers, it never exits the ***24 cells***.
 
 ```note
 Surprisingly, the 24-cell hexagon confines all natural numbers. The reason: no prime numbers occupy a cell with a right or left wall on the t-hexagon’s outer boundary, other than 2 and 3, the initial primes that forced the number line into this complex coil. Without a prime number in the outer set of triangles, the number line does not change to an outward course and ***remains forever contained in the 24 cells***. _([HexSpin](https://www.hexspin.com/defining-the-prime-hexagon/))_
@@ -720,182 +883,6 @@ This way will also be our approach to [Euler's identity](https://gist.github.com
 
 ## Spin Polarity
 
-```php
-0 (1, 1) blue_0  ◄--- 0
-1 (1, 1) blue_1
-2 (1, 1) blue_2
-3 (1, 1) blue_3
-4 (1, 1) blue_4
-5 (2, 1) purple_5
-6 (2, 1) purple_0
-7 (3, 1) red_1
-8 (3, 1) red_2
-9 (3, 1) red_3
-10 (3, 1) red_4
-11 (4, 1) yellow_5
-12 (4, 1) yellow_0
-13 (5, 1) green_1
-14 (5, 1) green_2
-15 (5, 1) green_3
-16 (5, 1) green_4
-17 (0, 1) cyan_5
-18 (0, 1) cyan_0  ◄---  18
------
-19 (1, 1) blue_1
-20 (1, 1) blue_2
-21 (1, 1) blue_3
-22 (1, 1) blue_4
-23 (2, 1) purple_5
-24 (2, 1) purple_0
-25 (2, 1) purple_1
-26 (2, 1) purple_2
-27 (2, 1) purple_3
-28 (2, 1) purple_4
-29 (2, -1) blue_5
-30 (2, -1) blue_0  ◄--- 30
------
-31 (1, -1) cyan_1
-32 (1, -1) cyan_2
-33 (1, -1) cyan_3
-34 (1, -1) cyan_4
-35 (1, -1) cyan_5
-36 (1, -1) cyan_0  ◄--- 36
------
-37 (1, 1) blue_1
-38 (1, 1) blue_2
-39 (1, 1) blue_3
-40 (1, 1) blue_4
-41 (2, 1) purple_5
-42 (2, 1) purple_0
-43 (3, 1) red_1
-44 (3, 1) red_2
-45 (3, 1) red_3
-46 (3, 1) red_4
-47 (4, 1) yellow_5
-48 (4, 1) yellow_0
-49 (4, 1) yellow_1
-50 (4, 1) yellow_2
-51 (4, 1) yellow_3
-52 (4, 1) yellow_4
-53 (4, -1) red_5
-54 (4, -1) red_0
-55 (4, -1) red_1
-56 (4, -1) red_2
-57 (4, -1) red_3
-58 (4, -1) red_4
-59 (4, 1) yellow_5
-60 (4, 1) yellow_0
-61 (5, 1) green_1
-62 (5, 1) green_2
-63 (5, 1) green_3
-64 (5, 1) green_4
-65 (5, 1) green_5
-66 (5, 1) green_0
-67 (5, -1) yellow_1
-68 (5, -1) yellow_2
-69 (5, -1) yellow_3
-70 (5, -1) yellow_4
-71 (4, -1) red_5
-72 (4, -1) red_0
-73 (3, -1) purple_1
-74 (3, -1) purple_2
-75 (3, -1) purple_3
-76 (3, -1) purple_4
-77 (3, -1) purple_5
-78 (3, -1) purple_0
-79 (3, 1) red_1
-80 (3, 1) red_2
-81 (3, 1) red_3
-82 (3, 1) red_4
-83 (4, 1) yellow_5
-84 (4, 1) yellow_0
-85 (4, 1) yellow_1
-86 (4, 1) yellow_2
-87 (4, 1) yellow_3
-88 (4, 1) yellow_4
-89 (4, -1) red_5
-90 (4, -1) red_0
-91 (4, -1) red_1
-92 (4, -1) red_2
-93 (4, -1) red_3
-94 (4, -1) red_4
-95 (4, -1) red_5
-96 (4, -1) red_0
-97 (3, -1) purple_1
-98 (3, -1) purple_2
-99 (3, -1) purple_3
-100 (3, -1) purple_4
-101 (2, -1) blue_5
-102 (2, -1) blue_0  ◄--- 102
------
-103 (1, -1) cyan_1
-104 (1, -1) cyan_2
-105 (1, -1) cyan_3
-106 (1, -1) cyan_4
-107 (0, -1) green_5
-108 (0, -1) green_0
-109 (5, -1) yellow_1
-110 (5, -1) yellow_2
-111 (5, -1) yellow_3
-112 (5, -1) yellow_4
-113 (4, -1) red_5
-114 (4, -1) red_0
-115 (4, -1) red_1
-116 (4, -1) red_2
-117 (4, -1) red_3
-118 (4, -1) red_4
-119 (4, -1) red_5
-120 (4, -1) red_0
-121 (4, -1) red_1
-122 (4, -1) red_2
-123 (4, -1) red_3
-124 (4, -1) red_4
-125 (4, -1) red_5
-126 (4, -1) red_0
-127 (3, -1) purple_1
-128 (3, -1) purple_2
-129 (3, -1) purple_3
-130 (3, -1) purple_4
-131 (2, -1) blue_5
-132 (2, -1) blue_0
-133 (2, -1) blue_1
-134 (2, -1) blue_2
-135 (2, -1) blue_3
-136 (2, -1) blue_4
-137 (2, 1) purple_5
-138 (2, 1) purple_0
-139 (3, 1) red_1
-140 (3, 1) red_2
-141 (3, 1) red_3
-142 (3, 1) red_4
-143 (3, 1) red_5
-144 (3, 1) red_0
-145 (3, 1) red_1
-146 (3, 1) red_2
-147 (3, 1) red_3
-148 (3, 1) red_4
-149 (4, 1) yellow_5
-150 (4, 1) yellow_0
-151 (5, 1) green_1
-152 (5, 1) green_2
-153 (5, 1) green_3
-154 (5, 1) green_4
-155 (5, 1) green_5
-156 (5, 1) green_0
-157 (5, -1) yellow_1
-158 (5, -1) yellow_2
-159 (5, -1) yellow_3
-160 (5, -1) yellow_4
-161 (5, -1) yellow_5
-162 (5, -1) yellow_0
-163 (5, 1) green_1
-164 (5, 1) green_2
-165 (5, 1) green_3
-166 (5, 1) green_4
-167 (0, 1) cyan_5
-168 (0, 1) cyan_0  ◄--- 168=π(1000)
-```
-
 Here is the usual model of ***the seven points and seven lines*** (including the circle) of the smallest finite projective plane (the [Fano plane](http://mathworld.wolfram.com/FanoPlane.html) is of ***[order 168](https://mathoverflow.net/a/455904)***):
 
 ```note
@@ -1000,21 +987,6 @@ You likely noticed I began with 2 rather than 1 or 0 when I first constructed th
 17 (0, 1) cyan_5
 18 (0, 1) cyan_0  ◄---  18
 ```
-
-The tessellating field of equilateral triangles fills with numbers, with spin orientation flipping with each prime number encountered, creating ***3 minor hexagons***.
-
-```tip
-Prime numbers are numbers that have only 2 factors: 1 and themselves.
-- For example, the first 5 prime numbers are 2, 3, 5, 7, and 11. By contrast, numbers with more than 2 factors are call composite numbers.
-- 1 is not a prime number because it can not be divided by any other integer except for 1 and itself. The only factor of 1 is 1.
-- On the other hand, 1 is also not a composite number because it can not be divided by any other integer except for 1 and itself.
-
-In conclusion, the number 1 is neither prime nor composite.
-```
-
-***π(6+11) = π(17) = 7***
-
-![](https://user-images.githubusercontent.com/36441664/274093531-0878e3e5-6be3-448e-9ad4-3b34523c1e9c.jpg)
 
 ```note
 Proceeding, the number line begins to coil upon itself; 20 lands on 2’s cell, 21 on 3’s cell. Prime number 23 sends the number line left to form the fourth (4th) hexagon, purple. As it is not a twin, the clockwise progression (rotation) reverses itself. Twin primes ***29 and 31 define the fifth (5th) hexagon***, cyan. Finally, 37, again not a twin, reverses the rotation of the system, so 47 can define the yellow hexagon _([HexSpin](https://www.hexspin.com/defining-the-prime-hexagon/))_.
