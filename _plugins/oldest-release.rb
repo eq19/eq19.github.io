@@ -23,5 +23,5 @@ Jekyll::Hooks.register :site, :post_read do |site|
   end
 
   releases = JSON.parse(response.body)
-  site.data["oldest_release"] = releases.reverse.find { |release| !release["draft"] }
+  site.data["oldest_release"] = releases.at(-1)
 end
