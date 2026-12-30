@@ -13,6 +13,69 @@ Addition is the form of an expression set equal to zero as the ***additive ident
 
 By the _[Euler's identity](https://eq19.github.io/#eulers-identity)_ this addition should form as one (1) unit of an object originated by the 18s structure. For further on let's call this unit as ***the base unit***.
 
+The **Addition zone** covers points **1–18** of the structure. It is where the prime hexagon sets off, and it lays the base for the multiplication, exponentiation and identition zones.
+
+## The prime hexagon
+
+The integers are placed one by one on a triangular grid. The path they follow is governed by the primes, and gradually closes into a hexagonal structure.
+
+<!-- replace HEXAGON_IMAGE_URL with the link to the 2–7 hexagon picture -->
+![First steps of the prime hexagon, 2 to 7](HEXAGON_IMAGE_URL)
+
+The picture shows the first steps, _2 → 3 → 4 → 5 → 6 → 7_, with the primes in red. Each number has a **position** on the hexagon and a **spin** (its direction of rotation).
+
+```note
+The prime hexagon is taken from [tsgallion/prime-hexagon](https://github.com/tsgallion/prime-hexagon).
+```
+
+## Marked points
+
+Some points return to a starting state of the hexagon, labelled _blue_0_ or _cyan_0_. eQuantum uses them as the borders of its web structure.
+
+| Point | State  | Role in the structure        |
+|------:|:-------|:-----------------------------|
+|     0 | blue_0 | start                        |
+|    18 | cyan_0 | end of Addition              |
+|    30 | blue_0 | end of Multiplication        |
+|    36 | cyan_0 | end of Exponentiation        |
+|   102 | blue_0 | end of Identition            |
+|   168 | cyan_0 | number of primes below 1000  |
+
+## Web structure
+
+| Zone           | Points | Arithmetic | Meaning            |
+|:---------------|:------:|:----------:|:-------------------|
+| Addition       |  1–18  | 3 + 4 = 7  | the base           |
+| Multiplication | 19–30  | 3 × 4 = 12 | 12 spins           |
+| Exponentiation | 31–36  |            | expands the 7      |
+| Identition     | 37–102 |            | expands the 12     |
+
+Together, the base of Addition (7) and Multiplication (12) gives **19**.
+
+## Pages of the Addition zone
+
+There are seven primes below 18, and each one opens a page. Following the pattern _3 + 4_, they fall into two groups.
+
+| Group | Spin | Prime | Page                                        |
+|:-----:|:----:|:-----:|:--------------------------------------------|
+|   3   |  1   |   2   | [True Prime Pairs](spin1/)                  |
+|   3   |  2   |   3   | [Primes Platform](spin2/)                   |
+|   3   |  3   |   5   | [Δ(19 vs 18) Scenario](spin3/)              |
+|   4   |  4   |   7   | [Power of 168 vs 618](spin4/)               |
+|   4   |  5   |  11   | [The Scheme 13:9](spin5/)                   |
+|   4   |  6   |  13   | [Prime Recycling ζ(s)](spin6/)              |
+|   4   |  7   |  17   | [The Implementation](spin7/)                |
+
+The other **11** points (1, 4, 6, 8, 9, 10, 12, 14, 15, 16 and 18) are not primes: _18 − 7 = 11_.
+
+```tip
+The next prime, 19, is the first page of the Multiplication zone.
+```
+
+```danger
+This is an exploratory idea and still a work in progress. The links between this structure and physics have not been established.
+```
+
 ## The 24 Cells Hexagon
 
 The most obvious interesting feature of proceeding this prime hexagon, the number line begins to coil upon itself, is it confines all numbers of primes spin!
