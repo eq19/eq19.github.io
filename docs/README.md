@@ -736,7 +736,7 @@ We apply this progression to the rest of the space, and find that the breakdown 
 ```tip
 {% assign val = 1 %}
 {% assign version = 0 | minus: val %}
-{{ site.data.release[version].body  }}
+{{ site.data.release[version].body }}
 ```
 
 ***π(1000) - loop(1,30) - loop(31,36) = 168 - 29 - 25 = 114 = π(1 + 618)***
