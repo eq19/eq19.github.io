@@ -198,7 +198,7 @@ Each time a prime number is encountered, the spin or ‘wall preference’ is sw
 168 (0, 1) cyan_0  ◄--- 168=π(1000)
 ```
 
-And it is the fact that 168 divided by 24 is ***exactly seven (7)***.
+As the number line winds about toward infinity, bending around prime numbers, it never exits the ***24 cells***. And it is the fact that 168 divided by 24 is ***exactly seven (7)***.
 
 ```tip
 The number of primes less than or equal to a thousand [`π(1000) = 168`](https://eq19.github.io/addition/#prime-hexagon) equals the number of hours in a week [`24 × 7 = 168`](https://eq19.github.io/#addition-zones). The tessellating field of equilateral triangles fills with numbers, with spin orientation flipping with each prime number encountered, creating ***three (3)*** minor hexagons.
@@ -256,22 +256,6 @@ This is an exploratory idea and still a work in progress. The links between this
 ```
 
 [![physics-standard-model](https://github.com/user-attachments/assets/87edec22-c33b-4dbb-9cdf-6ce85e909ada)](https://home.cern/science/physics/standard-model)
-
-The integers are placed one by one on a triangular grid. The path they follow is governed by the primes, and gradually closes into a hexagonal structure. As the number line winds about toward infinity, bending around prime numbers, it never exits the ***24 cells***.
-
-```note
-Surprisingly, the 24-cell hexagon confines all natural numbers. The reason: no prime numbers occupy a cell with a right or left wall on the t-hexagon’s outer boundary, other than 2 and 3, the initial primes that forced the number line into this complex coil. Without a prime number in the outer set of triangles, the number line does not change to an outward course and ***remains forever contained in the 24 cells***. _([HexSpin](https://www.hexspin.com/defining-the-prime-hexagon/))_
-```
-
-![74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0](https://github.com/eq19/maps/assets/8466209/dd0a99e5-07e6-43ab-aa07-47c49f963220)
-
-When we continue the spin within the discussed prime hexagon with the higher numbers there are the six (6) internal hexagons within the Prime Hexagon. 
-
-```note
-That is, if the powers of 10 all returned with blue spin, or as a series of rainbows, or evenly alternating colors or other non-random results, ***then I’d say prime numbers appear to have a linkage to 10.  I may not know what the the linkage is, just that it appears to exist*** _([HexSpin](https://www.hexspin.com/minor-hexagons/))_.
-```
-
-![image](https://github.com/eq19/maps/assets/36441664/8997b388-e0b8-481f-a763-76a46a07e085)
 
 ## The Root System 
 
@@ -963,6 +947,22 @@ You likely noticed I began with 2 rather than 1 or 0 when I first constructed th
 ***0 + 30 + 36 + 102 = 168 = π(1000)***
 
 ![19 vs 18](https://github.com/eq19/maps/assets/8466209/19f68eca-c0e1-48fc-9c9a-60d01cf26057)
+
+The integers are placed one by one on a triangular grid. The path they follow is governed by the primes, and gradually closes into a hexagonal structure. 
+
+```note
+Surprisingly, the 24-cell hexagon confines all natural numbers. The reason: no prime numbers occupy a cell with a right or left wall on the t-hexagon’s outer boundary, other than 2 and 3, the initial primes that forced the number line into this complex coil. Without a prime number in the outer set of triangles, the number line does not change to an outward course and ***remains forever contained in the 24 cells***. _([HexSpin](https://www.hexspin.com/defining-the-prime-hexagon/))_
+```
+
+![74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0](https://github.com/eq19/maps/assets/8466209/dd0a99e5-07e6-43ab-aa07-47c49f963220)
+
+When we continue the spin within the discussed prime hexagon with the higher numbers there are the six (6) internal hexagons within the Prime Hexagon. 
+
+```note
+That is, if the powers of 10 all returned with blue spin, or as a series of rainbows, or evenly alternating colors or other non-random results, ***then I’d say prime numbers appear to have a linkage to 10.  I may not know what the the linkage is, just that it appears to exist*** _([HexSpin](https://www.hexspin.com/minor-hexagons/))_.
+```
+
+![image](https://github.com/eq19/maps/assets/36441664/8997b388-e0b8-481f-a763-76a46a07e085)
 
 ## Minor Hexagon
 
