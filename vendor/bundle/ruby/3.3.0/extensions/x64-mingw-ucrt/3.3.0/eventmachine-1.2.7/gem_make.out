@@ -1,0 +1,24 @@
+current directory: D:/a/workterms/workterms/vendor/bundle/ruby/3.3.0/gems/eventmachine-1.2.7/ext/fastfilereader
+C:/hostedtoolcache/windows/Ruby/3.3.14/x64/bin/ruby.exe extconf.rb
+creating Makefile
+
+current directory: D:/a/workterms/workterms/vendor/bundle/ruby/3.3.0/gems/eventmachine-1.2.7/ext/fastfilereader
+make DESTDIR\= sitearchdir\=./.gem.20261230-7208-yj58z5 sitelibdir\=./.gem.20261230-7208-yj58z5 clean
+make: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+
+current directory: D:/a/workterms/workterms/vendor/bundle/ruby/3.3.0/gems/eventmachine-1.2.7/ext/fastfilereader
+make DESTDIR\= sitearchdir\=./.gem.20261230-7208-yj58z5 sitelibdir\=./.gem.20261230-7208-yj58z5
+make: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+generating fastfilereaderext-x64-mingw-ucrt.def
+compiling mapper.cpp
+compiling rubymain.cpp
+linking shared-object fastfilereaderext.so
+
+current directory: D:/a/workterms/workterms/vendor/bundle/ruby/3.3.0/gems/eventmachine-1.2.7/ext/fastfilereader
+make DESTDIR\= sitearchdir\=./.gem.20261230-7208-yj58z5 sitelibdir\=./.gem.20261230-7208-yj58z5 install
+make: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+/usr/bin/install -c -m 0755 fastfilereaderext.so ./.gem.20261230-7208-yj58z5
+
+current directory: D:/a/workterms/workterms/vendor/bundle/ruby/3.3.0/gems/eventmachine-1.2.7/ext/fastfilereader
+make DESTDIR\= sitearchdir\=./.gem.20261230-7208-yj58z5 sitelibdir\=./.gem.20261230-7208-yj58z5 clean
+make: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.

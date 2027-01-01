@@ -1,0 +1,24 @@
+current directory: D:/a/workterms/workterms/vendor/bundle/ruby/3.3.0/gems/http_parser.rb-0.8.1/ext/ruby_http_parser
+C:/hostedtoolcache/windows/Ruby/3.3.14/x64/bin/ruby.exe extconf.rb
+creating Makefile
+
+current directory: D:/a/workterms/workterms/vendor/bundle/ruby/3.3.0/gems/http_parser.rb-0.8.1/ext/ruby_http_parser
+make DESTDIR\= sitearchdir\=./.gem.20261230-7208-2i6jgl sitelibdir\=./.gem.20261230-7208-2i6jgl clean
+make: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+
+current directory: D:/a/workterms/workterms/vendor/bundle/ruby/3.3.0/gems/http_parser.rb-0.8.1/ext/ruby_http_parser
+make DESTDIR\= sitearchdir\=./.gem.20261230-7208-2i6jgl sitelibdir\=./.gem.20261230-7208-2i6jgl
+make: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+generating ruby_http_parser-x64-mingw-ucrt.def
+compiling ruby_http_parser.c
+compiling ryah_http_parser.c
+linking shared-object ruby_http_parser.so
+
+current directory: D:/a/workterms/workterms/vendor/bundle/ruby/3.3.0/gems/http_parser.rb-0.8.1/ext/ruby_http_parser
+make DESTDIR\= sitearchdir\=./.gem.20261230-7208-2i6jgl sitelibdir\=./.gem.20261230-7208-2i6jgl install
+make: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+/usr/bin/install -c -m 0755 ruby_http_parser.so ./.gem.20261230-7208-2i6jgl
+
+current directory: D:/a/workterms/workterms/vendor/bundle/ruby/3.3.0/gems/http_parser.rb-0.8.1/ext/ruby_http_parser
+make DESTDIR\= sitearchdir\=./.gem.20261230-7208-2i6jgl sitelibdir\=./.gem.20261230-7208-2i6jgl clean
+make: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.

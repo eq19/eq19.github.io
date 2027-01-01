@@ -1,0 +1,37 @@
+current directory: D:/a/workterms/workterms/vendor/bundle/ruby/3.3.0/gems/json-3.3.2/ext/json/ext/parser
+C:/hostedtoolcache/windows/Ruby/3.3.14/x64/bin/ruby.exe extconf.rb
+checking for rb_enc_interned_str() in ruby/encoding.h... yes
+checking for rb_str_to_interned_str() in ruby.h... yes
+checking for rb_hash_new_capa() in ruby.h... yes
+checking for rb_hash_bulk_insert() in ruby.h... yes
+checking for ruby_xfree_sized() in ruby.h... no
+checking for x86intrin.h... yes
+checking for _lzcnt_u64() in x86intrin.h... no
+checking for intrin.h... yes
+checking for __lzcnt64() in intrin.h... no
+checking for _BitScanReverse64() in intrin.h... yes
+checking for RUBY_TYPED_EMBEDDABLE in ruby.h... yes
+checking for whether -std=c99 is accepted as CFLAGS... yes
+checking for whether -mno-outline is accepted as CFLAGS... no
+checking for x86intrin.h... yes
+creating Makefile
+
+current directory: D:/a/workterms/workterms/vendor/bundle/ruby/3.3.0/gems/json-3.3.2/ext/json/ext/parser
+make DESTDIR\= sitearchdir\=./.gem.20261230-7208-i9h2y7 sitelibdir\=./.gem.20261230-7208-i9h2y7 clean
+make: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+
+current directory: D:/a/workterms/workterms/vendor/bundle/ruby/3.3.0/gems/json-3.3.2/ext/json/ext/parser
+make DESTDIR\= sitearchdir\=./.gem.20261230-7208-i9h2y7 sitelibdir\=./.gem.20261230-7208-i9h2y7
+make: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+generating parser-x64-mingw-ucrt.def
+compiling parser.c
+linking shared-object json/ext/parser.so
+
+current directory: D:/a/workterms/workterms/vendor/bundle/ruby/3.3.0/gems/json-3.3.2/ext/json/ext/parser
+make DESTDIR\= sitearchdir\=./.gem.20261230-7208-i9h2y7 sitelibdir\=./.gem.20261230-7208-i9h2y7 install
+make: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+/usr/bin/install -c -m 0755 parser.so ./.gem.20261230-7208-i9h2y7/json/ext
+
+current directory: D:/a/workterms/workterms/vendor/bundle/ruby/3.3.0/gems/json-3.3.2/ext/json/ext/parser
+make DESTDIR\= sitearchdir\=./.gem.20261230-7208-i9h2y7 sitelibdir\=./.gem.20261230-7208-i9h2y7 clean
+make: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
