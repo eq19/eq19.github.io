@@ -27,8 +27,8 @@ $RECYCLE.BIN/
 
 
 # jekyll
-#.sass-cache
-#.jekyll-cache
+.sass-cache
+.jekyll-cache
 #.jekyll-metadata
 
 
@@ -54,14 +54,14 @@ gha-creds-*.json
 
 
 # build
-#.env
-#.github
-#.devcontainer/
-#.devcontainer.json
+.env
+.github
+.devcontainer/
+.devcontainer.json
 
 
 # action
-#action.yml
+action.yml
 action.changelog.md
 
 
