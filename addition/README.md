@@ -214,20 +214,20 @@ There are seven primes below 18, and each one opens a page. Following the patter
 
 The other **11** points (1, 4, 6, 8, 9, 10, 12, 14, 15, 16 and 18) are not primes: _18 − 7 = 11_.
 
-| Point | State  | Role in the structure        |
-|------:|:-------|:-----------------------------|
-|     0 | blue_0 | start                        |
-|    18 | cyan_0 | end of Addition              |
-|    30 | blue_0 | end of Multiplication        |
-|    36 | cyan_0 | end of Exponentiation        |
-|   102 | blue_0 | first part of Identition     |
-|   132 | blue_0 | second part of Identition    |
-|   168 | cyan_0 | number of primes below 1000  |
+| No | Point | State  | Role in the structure        |
+|:--:|------:|:-------|:-----------------------------|
+|  1 |     0 | blue_0 | start                        |
+|  2 |    18 | cyan_0 | end of Addition              |
+|  3 |    30 | blue_0 | end of Multiplication        |
+|  4 |    36 | cyan_0 | end of Exponentiation        |
+|  5 |   102 | blue_0 | first part of Identition     |
+|  6 |   132 | blue_0 | second part of Identition    |
+|  7 |   168 | cyan_0 | number of primes below 1000  |
 
 Some points return to a starting state of the hexagon, labelled _blue_0_ or _cyan_0_. eQuantum uses them as the borders of its web structure.
 
 | Zone           | Points | Arithmetic  | Meaning            |
-|:---------------|:------:|:-----------:|:-------------------|
+|:---------------|:------:|:------------|:-------------------|
 | Addition       |  1–18  | 3 + 4 = 7   | the base           |
 | Multiplication | 19–30  | 3 × 4 = 12  | 12 spins           |
 | Exponentiation | 31–36  | 1 + 6 = 7   | expands the 7      |
@@ -237,8 +237,6 @@ Together, the base of Addition (7) and Multiplication (12) gives **19**. The nex
 ```
 
 ![](https://user-images.githubusercontent.com/36441664/274093531-0878e3e5-6be3-448e-9ad4-3b34523c1e9c.jpg)
-
-Therefore we count each part of [The Standard Model](https://home.cern/science/physics/standard-model) at its own level: ***3 forces*** (right), ***4 degrees*** of freedom of the Higgs field (center), and ***6 + 6 flavours*** of quarks and leptons (left), giving a total of 19.
 
 ```danger
 This is an exploratory idea and still a work in progress. The links between this structure and physics have not been established.
