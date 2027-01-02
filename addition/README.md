@@ -233,12 +233,12 @@ The other **11** points (1, 4, 6, 8, 9, 10, 12, 14, 15, 16 and 18) are not prime
 
 Some points return to a starting state of the hexagon, labelled _blue_0_ or _cyan_0_. eQuantum uses them as the borders of its web structure.
 
-| Zone           | Points | Arithmetic  | Meaning            |
-|:---------------|:------:|:-----------:|:-------------------|
-| Addition       |  1–18  | 3 + 4 = 7   | the base           |
-| Multiplication | 19–30  | 3 × 4 = 12  | 12 spins           |
-| Exponentiation | 31–36  | 1 + 6 = 7   | expands the 7      |
-| Identition     | 37–168 | 1 + 11 = 12 | expands the 12     |
+| Zone           | Points | Arithmetic | Meaning            |
+|:---------------|:------:|:----------:|:-------------------|
+| Addition       |  1–18  | 3 + 4 = 7  | the base           |
+| Multiplication | 19–30  | 3 × 4 = 12 | 12 spins           |
+| Exponentiation | 31–36  |            | expands the 7      |
+| Identition     | 37–168 |            | expands the 12     |
 
 Together, the base of Addition (7) and Multiplication (12) gives **19**.
 
