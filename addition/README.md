@@ -207,6 +207,7 @@ The number of primes less than or equal to a thousand [`π(1000) = 168`](https:/
 [![Euler Partition](https://github.com/eq19/maps/assets/8466209/b73fec0f-1798-4679-bbc2-ed6060484543)](https://eq19.github.io/identition/#euler-partition)
 
 
+```tip
 There are seven primes below 18, and each one opens a page. Following the pattern _3 + 4_, they fall into two groups.
 
 | Group | Spin | Prime | Page                                        |
@@ -240,11 +241,7 @@ Some points return to a starting state of the hexagon, labelled _blue_0_ or _cya
 | Exponentiation | 31–36  | 1 + 6 = 7   | expands the 7      |
 | Identition     | 37–168 | 1 + 11 = 12 | expands the 12     |
 
-Together, the base of Addition (7) and Multiplication (12) gives **19**.
-
-
-```tip
-The next prime, 19, is the first page of the Multiplication zone.
+Together, the base of Addition (7) and Multiplication (12) gives **19**. The next prime, 19, is the first page of the Multiplication zone.
 ```
 
 ![](https://user-images.githubusercontent.com/36441664/274093531-0878e3e5-6be3-448e-9ad4-3b34523c1e9c.jpg)
