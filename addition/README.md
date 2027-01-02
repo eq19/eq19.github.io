@@ -198,6 +198,7 @@ Each time a prime number is encountered, the spin or ‘wall preference’ is sw
 168 (0, 1) cyan_0  ◄--- 168=π(1000)
 ```
 
+$$
 
 ```tip
 There are seven primes below 18, and each one opens a page. Following the pattern _3 + 4_, they fall into two groups.
@@ -238,11 +239,16 @@ Together, the base of Addition (7) and Multiplication (12) gives **19**. The nex
 
 ![](https://user-images.githubusercontent.com/36441664/274093531-0878e3e5-6be3-448e-9ad4-3b34523c1e9c.jpg)
 
+$$
+
 ```danger
 This is an exploratory idea and still a work in progress. The links between this structure and physics have not been established.
 ```
 
 [![physics-standard-model](https://github.com/user-attachments/assets/87edec22-c33b-4dbb-9cdf-6ce85e909ada)](https://home.cern/science/physics/standard-model)
+
+The most striking part of this coil is that three loops close as 19 abuts 2, framing ***19 identities***
+as in the Standard Model: 3 forces, 4 Higgs components, 6 quarks and 6 leptons (3 + 4 + 6 + 6)!
 
 ## The Root System 
 
