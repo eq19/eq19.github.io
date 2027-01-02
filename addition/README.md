@@ -198,26 +198,19 @@ Each time a prime number is encountered, the spin or ‘wall preference’ is sw
 168 (0, 1) cyan_0  ◄--- 168=π(1000)
 ```
 
-As the number line winds about toward infinity, bending around prime numbers, it never exits the ***24 cells***. And it is the fact that 168 divided by 24 is ***exactly seven (7)***.
 
 ```tip
-The number of primes less than or equal to a thousand [`π(1000) = 168`](https://eq19.github.io/addition/#prime-hexagon) equals the number of hours in a week [`24 × 7 = 168`](https://eq19.github.io/#addition-zones). The tessellating field of equilateral triangles fills with numbers, with spin orientation flipping with each prime number encountered, creating ***three (3)*** minor hexagons.
-```
-
-[![Euler Partition](https://github.com/eq19/maps/assets/8466209/b73fec0f-1798-4679-bbc2-ed6060484543)](https://eq19.github.io/identition/#euler-partition)
-
-
 There are seven primes below 18, and each one opens a page. Following the pattern _3 + 4_, they fall into two groups.
 
-| Group | Spin | Prime | Page                                        |
-|:-----:|:----:|:-----:|:--------------------------------------------|
-|   3   |  1   |   2   | [True Prime Pairs](spin1/)                  |
-|   3   |  2   |   3   | [Primes Platform](spin2/)                   |
-|   3   |  3   |   5   | [Δ(19 vs 18) Scenario](spin3/)              |
-|   4   |  4   |   7   | [Power of 168 vs 618](spin4/)               |
-|   4   |  5   |  11   | [The Scheme 13:9](spin5/)                   |
-|   4   |  6   |  13   | [Prime Recycling ζ(s)](spin6/)              |
-|   4   |  7   |  17   | [The Implementation](spin7/)                |
+| Group | Spin | Prime | Page                           |
+|:-----:|:----:|:-----:|:-------------------------------|
+|   3   |  1   |   2   | [True Prime Pairs](spin1/)     |
+|   3   |  2   |   3   | [Primes Platform](spin2/)      |
+|   3   |  3   |   5   | [Δ(19 vs 18) Scenario](spin3/) |
+|   4   |  4   |   7   | [Power of 168 vs 618](spin4/)  |
+|   4   |  5   |  11   | [The Scheme 13:9](spin5/)      |
+|   4   |  6   |  13   | [Prime Recycling ζ(s)](spin6/) |
+|   4   |  7   |  17   | [The Implementation](spin7/)   |
 
 The other **11** points (1, 4, 6, 8, 9, 10, 12, 14, 15, 16 and 18) are not primes: _18 − 7 = 11_.
 
@@ -240,11 +233,7 @@ Some points return to a starting state of the hexagon, labelled _blue_0_ or _cya
 | Exponentiation | 31–36  | 1 + 6 = 7   | expands the 7      |
 | Identition     | 37–168 | 1 + 11 = 12 | expands the 12     |
 
-Together, the base of Addition (7) and Multiplication (12) gives **19**.
-
-
-```tip
-The next prime, 19, is the first page of the Multiplication zone.
+Together, the base of Addition (7) and Multiplication (12) gives **19**. The next prime, 19, is the first page of the Multiplication zone.
 ```
 
 ![](https://user-images.githubusercontent.com/36441664/274093531-0878e3e5-6be3-448e-9ad4-3b34523c1e9c.jpg)
@@ -876,6 +865,14 @@ Every permutation of the plane's points that preserves collinearity is a symmetr
 ***168 × 30 = 5040 = 7 × 6 × 5 × 4 × 3 × 2 × 1 = 7!***
 
 [![17725871866978639554485627109887](https://github.com/user-attachments/assets/f8262923-89dc-4304-a86b-9f2529d4fec7)](http://finitegeometry.org/sc/8/plane.html)
+
+As the number line winds about toward infinity, bending around prime numbers, it never exits the ***24 cells***. And it is the fact that 168 divided by 24 is ***exactly seven (7)***.
+
+```tip
+The number of primes less than or equal to a thousand [`π(1000) = 168`](https://eq19.github.io/addition/#prime-hexagon) equals the number of hours in a week [`24 × 7 = 168`](https://eq19.github.io/#addition-zones). The tessellating field of equilateral triangles fills with numbers, with spin orientation flipping with each prime number encountered, creating ***three (3)*** minor hexagons.
+```
+
+[![Euler Partition](https://github.com/eq19/maps/assets/8466209/b73fec0f-1798-4679-bbc2-ed6060484543)](https://eq19.github.io/identition/#euler-partition)
 
 ```note
 Cell types are interesting, but they simply reflect a ***modulo 6 view of numbers***.  More interesting are the six internal hexagons within the Prime Hexagon.  Like the Prime Hexagon, they are newly discovered. The minor hexagons form solely from the order, and type, of primes along the number line _([HexSpin](https://www.hexspin.com/minor-hexagons/))_.
